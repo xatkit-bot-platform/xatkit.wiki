@@ -1,6 +1,7 @@
 # Platforms
 - [*Xatkit Chat Platform*](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Chat-Platform)
 - [Xatkit Slack Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Slack-Platform)
+- [Xatkit Discord Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Discord-Platform)
 - [Xatkit Core Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Core-Platform)
 - [Xatkit Log Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Log-Platform)
 - [Xatkit Giphy Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Giphy-Platform)
