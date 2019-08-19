@@ -3,7 +3,6 @@
 
 Integrate GIFs from [Giphy](https://giphy.com/) in your execution model. This platform is bundled with the [Xatkit release](https://github.com/xatkit-bot-platform/xatkit-releases/releases).
 
-
 ## Providers
 
 The Giphy platform does not define any provider.
