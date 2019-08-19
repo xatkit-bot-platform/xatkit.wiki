@@ -1,2 +1,3 @@
 # Platforms
 - [Xatkit Core Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Core-Platform)
+- [Xatkit Log Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Log-Platform)
