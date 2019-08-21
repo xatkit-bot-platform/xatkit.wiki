@@ -1,6 +1,27 @@
-Xatkit is composed of two artifacts: a language editor available as a collection of eclipse plugins, and a runtime engine implemented in java. In this tutorial we show how to install these components and check they are correctly configured.
+This article details the contents of [Xatkit releases](https://github.com/xatkit-bot-platform/xatkit-releases/releases), how to install the framework, and how to check it is correctly configured.
 
-*Duration: 10 minutes*
+**Objectives**
+- Understand Xatkit releases' contents
+- Install Xatkit and the Eclipse plugins
+- Run and deploy the example bot
+
+# Xatkit releases
+
+Xatkit releases can be accessed on the [*releases* page of the xatkit-releases project](https://github.com/xatkit-bot-platform/xatkit-releases/releases). Each release contains two artifacts:
+- **xatkit_X.Y.Z.zip**: the Xatkit runtime bundled with a list of preset platforms. The Xatkit runtime runs your digital assistants, store logs and monitoring information, and manages your assistant's deployment and life-cycle. 
+- **xatkit-update-site_X.Y.Z.zip**: an Eclipse update site containing the Xatkit language editors. The editors allows to define intent libraries, platform specifications, and mix them in complex execution logic that can be executed by the Xatkit runtime. 
+
+In addition, each release contains the following information as part of its description:
+- A **release summary** highlighting the important updates, bugs fixed, and new features.
+- The **list of platforms bundled** with the release, with links to the corresponding Github repositories.
+- A link to an **online version of the Eclipse update site** that can be used to install/update Xatkit Eclipse plugins.
+- A detailed **changelog**
+
+*Xatkit Tip: release frequency*
+> Xatkit is released every month (typically on the first Monday). Development versions can be downloaded using the [Xatkit Development Toolkit (XDK)](https://github.com/xatkit-bot-platform/xatkit-dev).
+
+
+**[WIP]**
 
 ## Install Xatkit / Jarvis Eclipse plugins
 
