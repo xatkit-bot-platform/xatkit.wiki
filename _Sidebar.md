@@ -1,3 +1,6 @@
+# Tutorial
+- [Installation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Installation)
+
 # Platforms
 - [*Xatkit Chat Platform*](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Chat-Platform)
 - [Xatkit Slack Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Slack-Platform)
