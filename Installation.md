@@ -20,48 +20,88 @@ In addition, each release contains the following information as part of its desc
 *Xatkit Tip: release frequency*
 > Xatkit is released every month (typically on the first Monday). Development versions can be downloaded using the [Xatkit Development Toolkit (XDK)](https://github.com/xatkit-bot-platform/xatkit-dev).
 
+# Install Xatkit
 
-**[WIP]**
+## Requirements
 
-## Install Xatkit / Jarvis Eclipse plugins
+**All systems**
 
-Xatkit Eclipse plugins are developed on top of the **Eclipse Modeling Platform 2018-09**, that can be downloaded from the official [Eclipse website](https://www.eclipse.org/downloads/packages/release/2019-03/r/eclipse-modeling-tools). Note that previous versions of Eclipse should work, but are not officially supported.
+- [JDK 8](https://www.java.com/en/download/).
+- Eclipse Modeling Tools to install and edit Xatkit bots. Xatkit is developed on [Eclipse Modeling 4.11](https://www.eclipse.org/downloads/packages/release/2019-03/r/eclipse-modeling-tools).
 
-The plugins are bundled in an Eclipse update site. You can paste [this link](https://xatkit-bot-platform.github.io/xatkit-docs/releases/v2.0.0/update/) to the `Help > Install New Software >Work with` field. This will display the *Jarvis category*, that contains a single feature *Jarvis DSLs*. Select the feature and click `Next`.
+**Windows**
 
-> You can alternatively download the zipped version of the update site [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/Latest/xatkit-update-site_2.0.0.zip)
+- A bash interpreter (we recommend the one bundled with [Git for Windows](https://gitforwindows.org/))
 
-![Xatkit Plugins Installation](img/eclipse-update-xatkit.png)
+Xatkit is also tested on *Ubuntu 18.04.2*, other Linux distributions are not officially supported.
 
-Eclipse will compute the dependencies and present a summary of the installation (since the feature is self-contained this summary should only contain the one selected before), click on `Next`,  accept the terms of the license, and click on `finish`.
+## Install Xatkit Runtime
 
-**Note:** Xatkit Eclipse plugins are released under the [EPL v2 license](https://www.eclipse.org/legal/epl-2.0/).
+1- Download the `xatkit_X.Y.Z.zip` and `xatkit-update-site_X.Y.Z.zip` files from Xatkit [latest release](https://github.com/xatkit-bot-platform/xatkit-releases/releases).
 
-During the installation a warning pop-up will appear, asking if you are sure you want to install unsigned content, click on `Install Anyway`.
+2- Unzip `xatkit_X.Y.Z.zip`. This should create a directory named `xatkit`.
 
-Once done, restart your Eclipse. You can check that the Xatkit DSLs have been installed correctly by navigating to `Help > About Eclipse IDE > Installation Details > Installed Software`, and check that there is an entry named `Jarvis DSLs`.
+(*Note*: some releases may create a directory named `build` instead of `xatkit`, you can safely rename it if needed)
 
-![Installed Xatkit DSLs](img/installed-xatkit-dsls.png)
+3- Setup the environment variables
 
+**Windows**
 
+Execute `xatkit/xatkit-install-windows.bat` with administrative rights.
 
-## Download Xatkit Execution Engine
+**Ubuntu**
 
-Xatkit execution engine is packaged as a standalone `jar` application that can be downloaded [here](https://github.com/xatkit-bot-platform/xatkit/releases/download/Latest/xatkit_2.0.0.jar). You can check that the framework's requirements are fulfilled by running 
+Execute `xatkit/xatkit-install-linux.sh`.
+
+*Xatkit Tip: check your environment variables on Windows*
+
+> Open your bash interpreter and check that echo $XATKIT prints the path of the `xatkit` directory. If the printed value is empty you need to close your interpreter and open it again, the newly created environment variables will be reloaded.
+
+## Install Xatkit Eclipse plugins
+
+1- Open your Eclipse installation and navigate to `Help > Install New Software > Add > Archive`.
+
+2- Select the zipped update site `xatkit-update-site_X.Y.Z.zip` downloaded previously. The update site contains a single feature grouping the different language editors. Select it and press `Next`.
+
+![Eclipse Install Dialog](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-dev/img/install-eclipse.png)
+
+*Xatkit Tip: online update site*
+> Each release contains a link to an update-site URL you can use instead of the zipped one. 
+
+3- A warning pop-up will appear, asking if you are sure you want to install unsigned content, click on `Install Anyway`.
+
+4- Restart Eclipse and check the installation
+
+Navigating to `Help > About Eclipse IDE > Installation Details > Installed Software`, and check that there is an entry named `Xatkit DSLs`.
+
+# Check the installation
+
+Congratulations, you are now ready to create and deploy Xatkit bots!
+
+You can test your installation by navigating to the `xatkit/bin` directory and run the preset *GreetingsBot* example using the following command:
+
+**Windows**
 
 ```bash
-$ java -jar xatkit.jar
+./start-xatkit-windows.sh ../examples/GreetingsBot/GreetingsBot.properties
 ```
 
-(if needed, replace xatkit.jar with the exact name of your xatkit jar file)
-
-This should output the following error, because Xatkit requires a configuration file to deploy the chatbot. This will be the topic of the [next part of the tutorial](Getting-Started).
+**Ubuntu**
 
 ```bash
-Cannot start Xatkit, please provide as parameter the path of the Xatkit configuration file to use (You can check our online tutorial to learn how to setup a bot using Xatkit here: https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-chatbots)
-
+./start-xatkit-linux.sh ../examples/GreetingsBot/GreetingsBot.properties
 ```
 
-**Note:** Xatkit requires Java 8, you can download it from the [Oracle website](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Support later Java versions is planed for a future release (see [this issue](https://github.com/xatkit-bot-platform/xatkit/issues/107) for more information).
+The console will log some initialization information, and after a few seconds you should see the following message:
 
-Click [here](Getting-Started) to continue this tutorial and create your first bot with Xatkit!
+```bash
+You can test your chatbot here http://localhost:5000/admin (note that the bots behavior can be slightly different on the test page than when it is deployed on a server)
+```
+
+Open your browser and navigate to http://localhost:5000/admin to test your deployed chat bot!
+
+*XDK Tip: check the Greetings Bot definition*
+
+> The deployed bot is defined in `xatkit/examples/GreetingsBot`. It contains basic intents and execution rules to test that the installation is working. You can check the [tutorial]() to learn how bots are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki) for additional information on Xatkit capabilities.  Note that the Greetings Bot relies on regular expressions to process user inputs, you can take a look at [this tutorial article]() to empower your bots with advanced Natural Language Processing and Machine Learning intent extraction.
+
+![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-chatbox-example.png)
