@@ -12,3 +12,4 @@
 - [Xatkit Github Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Github-Platform)
 - [Xatkit UML Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-UML-Platform)
 - [Xatkit Neo4j Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Neo4j-Platform)
+- [Xatkit WordPress Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-WordPress-Platform)
