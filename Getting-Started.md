@@ -84,6 +84,8 @@ Our configuration file contains 3 properties:
 - `xatkit.libraries.custom.<alias_name>` is mandatory for each *library import with an alias*. And specifies the path of the **compiled intent library** to bind to the alias. As for execution model, both relative and absolute paths are supported. Note that the alias mechanism is further detailed in [the tutorial article on remote bot deployment](), the key point for now is to make sure that all the aliases defined in your execution model are bound to concrete paths in your configuration.
 - `xatkit.platforms.abstract.ChatPlatform = com.xatkit.plugins.react.platform.ReactPlatform` specifies which concrete messaging service should be used to deploy the generic *ChatPlatform*. You can find the list of supported messaging services in [this article](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Chat-Platform#known-concrete-platforms). In this example we deploy our bot on the [React Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-React-Platform), allowing us to quickly test the bot locally. Different deployment options are covered in [this tutorial]().
 
+Xatkit defined various *properties* that can be set in the configuration to customize the behavior and deployment of the bot. You can check the list of all the properties supported by the *Xatkit Runtime* component [here](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Options), and find platform-specific properties in the corresponding platform's wiki article.
+
 ## Start your bot
 
 We now have all the pieces we need to deploy and test our bot! To do so, open a bash interpreter (for Windows users we recommend the one bundled with [Git for Windows](https://gitforwindows.org/)), navigate to your Xatkit installation's bin directory, and start your bot:
@@ -118,3 +120,7 @@ Here are possible extensions that reuse the key points of this tutorial:
 > Xatkit doesn't automatically redeploy your bot when you update it. To test a new version of the bot you need to stop the current Xatkit application, and start it again.
 
 If you prefer to check the extended GreetingsBot by yourself you can find it in your local Xatkit installation at this location: `xatkit/examples/GreetingsBot-Extended`.
+
+## What's next?
+
+You can continue reading [here]() to learn how to extract information from user input and how to create complex conversation flows with Xatkit. You can also check this [tutorial article]() to see how to configure Xatkit to use an advanced *intent recognition* service like [Google DialogFlow](https://dialogflow.com/). If you want to learn more about other messaging services that can be used to deploy the bot you can check this [tutorial article]().
