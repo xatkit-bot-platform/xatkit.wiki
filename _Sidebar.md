@@ -1,5 +1,6 @@
 # Pages
 - [Home](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Home)
+- [Xatkit Options](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Options)
 
 # Tutorial
 - [Installation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Installation)
