@@ -1,5 +1,9 @@
+# Pages
+- [Home](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Home)
+
 # Tutorial
 - [Installation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Installation)
+- [Getting Started](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Getting-Started)
 
 # Platforms
 - [*Xatkit Chat Platform*](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Chat-Platform)
