@@ -1,4 +1,4 @@
-This article presents the core concepts allowing to define and run bots with Xatkit.
+This article presents the core concepts to define and run bots with Xatkit.
 
 **Objectives**
 - Learn how to design simple intents with the Xatkit language
