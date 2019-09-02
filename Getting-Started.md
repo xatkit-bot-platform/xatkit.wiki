@@ -123,4 +123,4 @@ If you prefer to check the extended GreetingsBot by yourself you can find it in 
 
 ## What's next?
 
-You can continue reading [here]() to learn how to extract information from user input and how to create complex conversation flows with Xatkit. You can also check this [tutorial article]() to see how to configure Xatkit to use an advanced *intent recognition* service like [Google DialogFlow](https://dialogflow.com/). If you want to learn more about other messaging services that can be used to deploy the bot you can check this [tutorial article]().
+You can continue reading [here]() to learn how to extract information from user input and how to create complex conversation flows with Xatkit. You can also check this [tutorial article](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow) to see how to configure Xatkit to use an advanced *intent recognition* service like [Google DialogFlow](https://dialogflow.com/). If you want to learn more about other messaging services that can be used to deploy the bot you can check this [tutorial article]().
