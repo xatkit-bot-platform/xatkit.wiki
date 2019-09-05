@@ -84,4 +84,4 @@ Your bot is now powered by DialogFlow, and can detect intents from user inputs t
 
 ## What's next?
 
-You can continue reading [here]() to learn how to deploy the *GreetingsBot* on other messaging platforms such as Slack. You can also check [this article]() to see how to extract information from user input and how to create complex conversation flows with Xatkit.
+You can continue reading [here](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Deploying-on-Slack) to learn how to deploy the *GreetingsBot* on other messaging platforms such as Slack. You can also check [this article]() to see how to extract information from user input and how to create complex conversation flows with Xatkit.
