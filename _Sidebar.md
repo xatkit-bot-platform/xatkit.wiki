@@ -5,6 +5,7 @@
 # Tutorial
 - [Installation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Installation)
 - [Getting Started](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Getting-Started)
+- [Integrating DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
 
 # Platforms
 - [*Xatkit Chat Platform*](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Chat-Platform)
