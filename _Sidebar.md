@@ -21,3 +21,4 @@
 - [Xatkit Neo4j Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Neo4j-Platform)
 - [Xatkit WordPress Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-WordPress-Platform)
 - [Xatkit Twitter Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
+- [Xatkit Zapier Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
