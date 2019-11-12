@@ -13,6 +13,14 @@ The React platform defines the following providers:
 | -------------------------- | ----- | ------------------ | ------------------------------------------------------------ |
 | ChatProvider | Intent | - `chat.channel`: the identifier of the channel that sent the message<br/> - `chat.username`: the name of the user that sent the message<br/> - `chat.rawMessage`: the raw message sent by the user (before NLP processing) | Receive messages from a communication channel and translate them into Xatkit-compatible intents (*inherited from [ChatPlatform](https://github.com/xatkit-bot-platform/xatkit-chat-platform)*) |
 | ReactIntentProvider | Intent | - `react.channel`: the identifier of the react channel that sent the message<br/> - `react.username`: the name of the react user that sent the message<br/> - `react.rawMessage`: the raw message sent by the user (before NLP processing)<br/> | Receive messages from the react component and translates them into Xatkit-compatible intents. Note that `react.channel`, `react.username`, and `react.rawMessage` contain the same values as `chat.channel`, `chat.username`, and `chat.rawMessage` |
+| ReactEventProvider | Event | - | Receive non-textual events from the react component and translates them into Xatkit-compatible events. |
+
+### ReactEventProvider Events
+
+| Event         | Context | Parameters                                                   | Description                                                  |
+| ------------- | ------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Client_Ready  | `react` | - `channel` (**String**): the identifier of the react channel associated to the new client | Event sent when a new react client connects to the Xatkit. **Note**: this event sets the context parameter `react.channel`, allowing to use a `Reply` action to post a message in response. |
+| Client_Closed | `react` | - `channel` (**String**): the identifier of the react channel associated to the closed client | Event sent when a react client disconnects from Xatkit. **Note**: this event sets the context parameter `react.channel`, but **does not ensure that a `Reply` action invocation as a response to this event will be successful**. |
 
 ## Actions
 
@@ -27,7 +35,12 @@ The React platform defines the following providers:
 
 ## Options
 
-The log platform does not support any configuration option.
+The React platform supports the following configuration options
+
+| Key                       | Values  | Description                                                  | Constraint                                                   |
+| ------------------------- | ------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| `xatkit.react.client.url` | String  | The base URL of the website displaying the react chat component. Supports wildcard (`"*"`) to allow any domain. | **Optional** (default to `<xatkit.server.public_url>:<xatkit.server.port>`) |
+| `xatkit.react.port`       | Integer | The port used to start the socket server used by the React platform. | **Optional** (default `5001`)                                |
 
 **Note**: if the react platform is used as a concrete implementation of the [*ChatPlatform*](https://github.com/xatkit-bot-platform/xatkit-chat-platform) the following property must be set in the Xatkit configuration:
 
