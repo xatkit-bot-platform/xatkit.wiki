@@ -13,6 +13,7 @@ These options affect Xatkit behavior independently of the selected *intent recog
 | Key                      | Values | Description                                                  | Constraint    |
 | ------------------------ | ------ | ------------------------------------------------------------ | ------------- |
 | `xatkit.execution.model` | String | The path of the execution model to run. This path can be relative or absolute. | **Mandatory** |
+| `xatkit.message.delay` | Integer | The delay (in milliseconds) to wait before sending message | Optional (default `0`) |
 |`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `true`) |
 |`xatkit.data.directory` | String | The path of the directory used to store execution data | Optional (default `./data`) |
 |`xatkit.server.port` | Integer | The port used by the Xatkit server to receive events and expose services | Optional (default 5000) |
