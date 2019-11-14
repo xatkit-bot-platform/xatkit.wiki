@@ -1,6 +1,7 @@
 # Pages
 - [Home](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Home)
 - [Xatkit Options](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Options)
+- [REST API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
 
 # Tutorial
 - [Installation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Installation)
