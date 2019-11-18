@@ -93,6 +93,18 @@ Navigating to `Help > About Eclipse IDE > Installation Details > Installed Softw
 
 # Check the installation
 
+## Server-side installations
+
+If you are installing Xatkit on a server you need to perform an extra step to configure Xatkit with the public URL that will be used by client applications to access it (by default Xatkit uses `http://localhost`). You can use the following commands to set the Xatkit `public_url` property to `http://example.com`: 
+```
+cd ../examples/GreetingsBot
+echo 'xatkit.server.public_url = http://example.com' >> GreetingsBot.properties
+```
+
+This will make the bot available at the specified URL. Note that the [Xatkit wiki](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Options) provides additional options to configure the server (platform-specific options are also available in the corresponding platform page in the wiki)
+
+## Run your first Xatkit bot
+
 Congratulations, you are now ready to create and deploy Xatkit bots!
 
 You can test your installation by navigating to the `xatkit/bin` directory and run the preset *GreetingsBot* example using the following command:
@@ -120,6 +132,8 @@ You can test your chatbot here http://localhost:5000/admin (note that the bots b
 ```
 
 Open your browser and navigate to http://localhost:5000/admin to test your deployed chat bot!
+
+*Note*: if you are installing Xatkit on a server the logged message will contain the following pattern instead of the default localhost one: `<public_url>:5000/admin`. Navigate to this address to print and see your bot in action!
 
 *XDK Tip: check the Greetings Bot definition*
 
