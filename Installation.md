@@ -49,13 +49,30 @@ Xatkit is also tested on *Ubuntu 18.04.2*, other Linux distributions are not off
 
 Execute `xatkit/xatkit-install-windows.bat` with administrative rights.
 
+*Xatkit Tip: check your environment variables*
+
+> Open your bash interpreter and check that `echo $XATKIT` prints the path of the `xatkit` directory. If the printed value is empty you need to close your interpreter and open it again, the newly created environment variables will be reloaded.
+
+
 **Ubuntu**
 
-Execute `xatkit/xatkit-install-linux.sh`.
+Give execution permissions to the installation script and execute it: 
+```bash
+cd xatkit
+sed -i -e 's/\r$//' xatkit-install-linux.sh
+chmod +x xatkit-install-linux.sh
+./xatkit-install-linux.sh
+```
 
-*Xatkit Tip: check your environment variables on Windows*
+*Note*: the `sed` command is required for Xatkit 3.0.0 because end of line characters were wrongly encoded in the released zip (see [this issue](https://github.com/xatkit-bot-platform/xatkit-releases/issues/12) for more information).
 
-> Open your bash interpreter and check that echo $XATKIT prints the path of the `xatkit` directory. If the printed value is empty you need to close your interpreter and open it again, the newly created environment variables will be reloaded.
+*Xatkit Tip: check your environment variables*
+
+> Open your bash interpreter and check that `echo $XATKIT` prints the path of the `xatkit` directory. If the printed value is empty you can copy the `export XATKIT=<path to your xatkit directory>` command printed by the installation script and execute it.
+
+*Xatkit Tip: Setup your `.bashrc` file*
+
+> You can copy the `export XATKIT=<path to your xatkit directory>` command in your `~/.bashrc` file to make sure the environment variable is set every time you start a new shell.
 
 ## Install Xatkit Eclipse plugins
 
