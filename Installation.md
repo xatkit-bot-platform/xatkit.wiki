@@ -133,7 +133,7 @@ You can test your chatbot here http://localhost:5000/admin (note that the bots b
 
 Open your browser and navigate to http://localhost:5000/admin to test your deployed chat bot!
 
-*Note*: if you are installing Xatkit on a server the logged message will contain the following pattern instead of the default localhost one: `<public_url>:5000/admin`. Navigate to this address to print and see your bot in action!
+**Note**: if you are installing Xatkit on a server the logged message will contain the following pattern instead of the default localhost one: `<public_url>:5000/admin`. Navigate to this address to print and see your bot in action!
 
 *XDK Tip: check the Greetings Bot definition*
 
