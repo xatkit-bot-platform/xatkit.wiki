@@ -106,8 +106,12 @@ You can test your installation by navigating to the `xatkit/bin` directory and r
 **Ubuntu**
 
 ```bash
+sed -i -e 's/\r$//' xatkit-install-linux.sh
+chmod +x xatkit-install-linux.sh
 ./start-xatkit-linux.sh ../examples/GreetingsBot/GreetingsBot.properties
 ```
+
+*Note*: the `sed` command is required for Xatkit 3.0.0 because end of line characters were wrongly encoded in the released zip (see [this issue](https://github.com/xatkit-bot-platform/xatkit-releases/issues/12) for more information).
 
 The console will log some initialization information, and after a few seconds you should see the following message:
 
