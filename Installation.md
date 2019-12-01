@@ -118,7 +118,7 @@ You can test your installation by navigating to the `xatkit/bin` directory and r
 **Ubuntu**
 
 ```bash
-sed -i -e 's/\r$//' xatkit-install-linux.sh
+sed -i -e 's/\r$//' start-xatkit-linux.sh
 chmod +x start-xatkit-linux.sh
 ./start-xatkit-linux.sh ../examples/GreetingsBot/GreetingsBot.properties
 ```
