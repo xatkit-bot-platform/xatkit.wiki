@@ -1,4 +1,4 @@
-This repository contains the releases of the Xatkit framework. You can download the latest release [here](https://github.com/xatkit-bot-platform/xatkit-releases/releases/tag/3.0.0), or pick the one you need from the [release list](https://github.com/xatkit-bot-platform/xatkit-releases/releases).
+This repository contains the releases of the Xatkit framework. You can download the latest release [here](https://github.com/xatkit-bot-platform/xatkit-releases/releases/tag/4.0.0), or pick the one you need from the [release list](https://github.com/xatkit-bot-platform/xatkit-releases/releases).
 
  # What's in the box?
 
@@ -9,7 +9,7 @@ Each release contains two artifacts:
 
 # Quick Start
 
-1- Download the [latest release](https://github.com/xatkit-bot-platform/xatkit-releases/releases/tag/3.0.0) and extract *xatkit_3.0.0*.
+1- Download the [latest release](https://github.com/xatkit-bot-platform/xatkit-releases/releases/tag/4.0.0) and extract *xatkit_4.0.0.zip*.
 
 2- Setup the environment variable
 
@@ -47,7 +47,7 @@ The console will log some initialization information, and after a few seconds yo
 You can test your chatbot here http://localhost:5000/admin (note that the bots behavior can be slightly different on the test page than when it is deployed on a server)
 ```
 
-Open your browser and navigate to http://localhost:5000/admin to test your deployed web-based bot!
+Open your browser and navigate to http://localhost:5000/admin to test your deployed web-based bot! Remember this bot is just a greetings bot to test your installation so beyond saying 'Hi', the bot will respond to everything else with the default answer!. Also, to simplify its configuration, this sample bot just uses regular expression to match your intent but you could easily configure it to [use a real NLP such as DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
 
 ![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-chatbox-example.png)
 
@@ -55,7 +55,7 @@ Open your browser and navigate to http://localhost:5000/admin to test your deplo
 
 Congratulations, you just started your first Xatkit digital assistant!
 
-You can now have a look at the [tutorial](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Getting-Started) to learn how assistants are defined with the Xatkit language, or if you are already familiar with it you can take a look around in the wiki for additional information on Xatkit capabilities. Note that the example Greetings Bot relies on regular expressions to process user inputs, you can take a look at [this tutorial article](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow) to empower your bots with advanced Natural Language Processing and Machine Learning intent extraction.
+You can now have a look at the [tutorial](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Getting-Started) to learn how assistants are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki) for additional information on Xatkit capabilities.
 
 # Troubleshooting
 
@@ -67,4 +67,4 @@ You want to contribute to Xatkit? We would love to hear from you and provide all
 
 You can use the XDK to clone the Xatkit repositories and add your awesome contributions. Once you are ready, you can open a pull-request on the repository you updated and we will be happy to review your code and help you!
 
-You have created a brand new platform for Xatkit? You can [contact us]() and we will take a look at it! If you want to increase the visibility of your contribution we can create a dedicated repository for it in the Xatkit organization on Github.
+You have created a brand new platform for Xatkit? You can [contact us](mailto:admin@xatkit.com) and we will take a look at it! If you want to increase the visibility of your contribution we can create a dedicated repository for it in the Xatkit organization on Github.
