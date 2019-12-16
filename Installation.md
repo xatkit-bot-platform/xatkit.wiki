@@ -141,7 +141,7 @@ Open your browser and navigate to http://localhost:5000/admin to test your deplo
 
 ![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-chatbox-example.png)
 
-# Start Xatkit as a systemd service (Optional)
+# Deploy Xatkit as a systemd service (Optional)
 
 The following instructions detail how to start Xatkit (with the *GreetingsBot* example) as a systemd service to run it automatically at system boot. In the following we assume that Xatkit is installed in `/opt/xatkit`.
 
