@@ -165,10 +165,10 @@ git submodule update --recursive
 To deploy a Xatkit example server in Linux running in localhost, run the following commands:
 
 ```bash
-git clone https://github.com/xatkit-bot-platform/xatkit-dev.git
-cd xatkit-dev
+git clone https://github.com/xatkit-bot-platform/xatkit.git
+cd xatkit
+git submodule update --init --recursive
 . install-linux.sh
-./init.sh
 ./build.sh --all --skip-tests --product
 . build/xatkit-install-linux.sh
 ./build/bin/start-xatkit-linux.sh  build/examples/GreetingsBots/GreetingsBot/GreetingsBot.properties 
