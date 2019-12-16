@@ -141,6 +141,24 @@ Open your browser and navigate to http://localhost:5000/admin to test your deplo
 
 ![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-dev/img/greetings-bot-chatbox-example.png)
 
+## Build the latest development version
+
+The `git submodule update` command fetches the Xatkit repositories at the commit corresponding to the latest release. If you want to contribute to Xatkit you probably want to work on the latest development version. To do so you can run the following command:
+
+```bash
+git submodule foreach 'git checkout master'
+./build.sh --all --skip-tests --product
+```
+
+This will checkout the `master` branch of all the submodules, and build a fresh installation of Xatkit with the latest versions of each repository. 
+
+If you want to pull the latest updates of Xatkit you can run the following command:
+
+```bash
+git submodule update --recursive
+./build.sh --all --skip-tests --product
+```
+
 ## TL;DR
 
 To deploy a Xatkit example server in Linux running in localhost, run the following commands:
