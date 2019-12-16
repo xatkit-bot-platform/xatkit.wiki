@@ -140,3 +140,44 @@ Open your browser and navigate to http://localhost:5000/admin to test your deplo
 > The deployed bot is defined in `xatkit/examples/GreetingsBot`. It contains basic intents and execution rules to test that the installation is working. You can check the [tutorial](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Getting-Started) to learn how bots are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki) for additional information on Xatkit capabilities.  Note that the Greetings Bot relies on regular expressions to process user inputs, you can take a look at [this tutorial article]() to empower your bots with advanced Natural Language Processing and Machine Learning intent extraction.
 
 ![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-chatbox-example.png)
+
+# Start Xatkit as a systemd service (Optional)
+
+The following instructions detail how to start Xatkit (with the *GreetingsBot* example) as a systemd service to run it automatically at system boot. In the following we assume that Xatkit is installed in `/opt/xatkit`.
+
+1. Create a `/etc/systemd/system/xatkit.service` file, for example using nano:
+
+```bash
+sudo nano /etc/systemd/system/xatkit.service
+```
+
+2. Copy the example unit file below to the `/etc/systemd/system/xatkit.service` file:
+
+```
+[Unit]
+Description=Xatkit service
+Wants=network-online.target
+After=network.target network-online.target
+
+[Service]
+Environment=XATKIT=/opt/xatkit
+ExecStart=/bin/bash -c '${XATKIT}/bin/start-xatkit-linux.sh ${XATKIT}/examples/GreetingsBots/GreetingsBot/GreetingsBot.properties'
+Type=simple
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+```
+
+3. Enable the service:
+
+```bash
+sudo systemctl enable xatkit
+```
+
+4. Start the service for the first time:
+
+```bash
+sudo systemctl start xatkit
+```
