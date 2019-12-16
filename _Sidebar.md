@@ -1,7 +1,6 @@
 # Pages
 - [Home](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Home)
 - [Xatkit Options](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Options)
-- [REST API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
 
 # Tutorial
 - [Installation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Installation)
@@ -24,3 +23,7 @@
 - [Xatkit WordPress Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-WordPress-Platform)
 - [Xatkit Twitter Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
 - [Xatkit Zapier Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
+
+# Developer Resources
+- [REST API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
+- [Build Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
