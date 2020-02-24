@@ -7,15 +7,15 @@ This article presents the core concepts to define and run bots with Xatkit.
 - Extend the [GreetingsBot](https://github.com/xatkit-bot-platform/xatkit-examples/tree/master/GreetingsBot) with custom intents and execution scenario
 
 *Xatkit Tip: check your installation*
-> To complete this tutorial you need to have a local installation of Xatkit as well as the Xatkit Eclipse plugins installed in your Eclipse IDE. You can check the [installation instructions](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Installation) to know how to setup your Xatkit environment.
+> To complete this tutorial you need to have a local installation of Xatkit as well as the Xatkit Eclipse plugins installed in your Eclipse IDE. You can check the [installation instructions](https://github.com/xatkit-bot-platform/xatkit/wiki/Installation) to know how to setup your Xatkit environment.
 
 ## Open the *GreetingsBot* example
 
-The GreetingsBot is a bot example embedded with [Xatkit releases](https://github.com/xatkit-bot-platform/xatkit-releases/releases). You can open it in Eclipse by importing the Eclipse project located in  `xatkit/examples/GreetingsBot`.
+The GreetingsBot is a bot example embedded with Xatkit (be sure to complete the [installation](https://github.com/xatkit-bot-platform/xatkit/wiki/Installation) first). You can open it in Eclipse by importing the Eclipse project located in  `xatkit/examples/GreetingsBot`.
 
 Once imported, Eclipse should show the following content in your *Package Explorer*:
 
-![Imported GreetingsBot Project](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-import-eclipse.png)
+![Imported GreetingsBot Project](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-import-eclipse.png)
 
 A Xatkit project is composed of *4 different types of file*:
 - At least one `.intent` file containing the input matched by the bot
@@ -27,7 +27,7 @@ A Xatkit project is composed of *4 different types of file*:
 
 Open `GreetingsBot-Lib.intent`. A pop-up may appear asking if you want to convert the project to a Xtext project. You can confirm it and the following editor will show up:
 
-![GreetingsBot Library](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-library-editor-eclipse.png)
+![GreetingsBot Library](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-library-editor-eclipse.png)
 
 The first line defines the **name** of the *intent library*. The library name is used to identify the library, and provide useful auto-completion information in the other editors.
 
@@ -40,7 +40,7 @@ The rest of the file is composed of two **intents** that represent the user inte
 
 Open `GreetingsBot-Ex.execution`. The following editor will show up:
 
-![Greetings Bot Execution Model](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-execution-editor-eclipse.png)
+![Greetings Bot Execution Model](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-execution-editor-eclipse.png)
 
 Execution models contains 3 sections:
 - a set of **library and platform imports** that define what are the *intent libraries* and *platforms* used by the bot
@@ -52,7 +52,7 @@ Execution models contains 3 sections:
 Our example defines 2 *library imports* and 1 *platform import*
 - `import library "GreetingsBot/GreetingsBot-Lib.xmi"` tells Xatkit to use the *intent library* defined in the previous section. In the example the provided path is relative to the workspace (`<project_name>/<file_name>)`, but absolute paths are also supported.
 - `import library "CoreLibrary"` specifies that the bot uses some intents defined in the *Core Library*, a set of intents bundled with Xatkit and providing generic, high-level intents that can be reused in multiple bots.
-- `import platform "ChatPlatform"` specifies that the bot uses the [Chat Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Chat-Platform), a generic messaging platform that can be deployed on multiple messaging services like [Slack](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Slack-Platform) or [Discord](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Discord-Platform), or our [React-based web component](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-React-Platform).
+- `import platform "ChatPlatform"` specifies that the bot uses the [Chat Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Chat-Platform), a generic messaging platform that can be deployed on multiple messaging services like [Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Slack-Platform) or [Discord](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Discord-Platform), or our [React-based web component](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-React-Platform).
 
 *Xatkit Tip: the alias mechanism*
 > The `as GreetingsBotLib` clause is an **optional alias** that can be dynamically re-mapped to a path when deploying the bot. This is required for custom imports (i.e. not provided as part of Xatkit bundled platforms and libraries) when the bot is not deployed on the machine it has been developed on (for example, the GreetingsBot is developed by us but can be run on your machine without changing any path thanks to this alias). The alias mechanism is further detailed in the [tutorial article on remote bot deployment]().
@@ -77,14 +77,14 @@ Our example defines 3 execution rules:
 
 We now have defined the intents and the execution logic of our bot. The last step we need to perform is to deploy it. Open `GreetingsBot.properties`, this file contains the configuration elements required to deploy the developed bot:
 
-![Greetings Bot Properties File](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-properties-eclipse.png)
+![Greetings Bot Properties File](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-properties-eclipse.png)
 
 Our configuration file contains 3 properties:
 - `xatkit.execution.model` is mandatory, and specifies the path of the **compiled execution** file to run. In our example the path is provided as a relative path, but absolute paths are also supported. Note that relative path are relative to the `.properties` location.
 - `xatkit.libraries.custom.<alias_name>` is mandatory for each *library import with an alias*. And specifies the path of the **compiled intent library** to bind to the alias. As for execution model, both relative and absolute paths are supported. Note that the alias mechanism is further detailed in [the tutorial article on remote bot deployment](), the key point for now is to make sure that all the aliases defined in your execution model are bound to concrete paths in your configuration.
-- `xatkit.platforms.abstract.ChatPlatform = com.xatkit.plugins.react.platform.ReactPlatform` specifies which concrete messaging service should be used to deploy the generic *ChatPlatform*. You can find the list of supported messaging services in [this article](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Chat-Platform#known-concrete-platforms). In this example we deploy our bot on the [React Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-React-Platform), allowing us to quickly test the bot locally. Different deployment options are covered in [this tutorial]().
+- `xatkit.platforms.abstract.ChatPlatform = com.xatkit.plugins.react.platform.ReactPlatform` specifies which concrete messaging service should be used to deploy the generic *ChatPlatform*. You can find the list of supported messaging services in [this article](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Chat-Platform#known-concrete-platforms). In this example we deploy our bot on the [React Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-React-Platform), allowing us to quickly test the bot locally. Different deployment options are covered in [this tutorial]().
 
-Xatkit defined various *properties* that can be set in the configuration to customize the behavior and deployment of the bot. You can check the list of all the properties supported by the *Xatkit Runtime* component [here](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Options), and find platform-specific properties in the corresponding platform's wiki article.
+Xatkit defined various *properties* that can be set in the configuration to customize the behavior and deployment of the bot. You can check the list of all the properties supported by the *Xatkit Runtime* component [here](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options), and find platform-specific properties in the corresponding platform's wiki article.
 
 ## Start your bot
 
@@ -103,7 +103,7 @@ You can test your chatbot here http://localhost:5000/admin (note that the bots b
 
 Open your browser and navigate to http://localhost:5000/admin to test your deployed chat bot!
 
-![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-chatbox-example.png)
+![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-chatbox-example.png)
 
 Note that in this tutorial we use Xatkit's default *intent recognition* that performs exact matches based on regular expressions. This means that you have to send messages that are strictly the same as the ones defined in your *intents' inputs*. The configuration of advanced intent recognition services is detailed in this [tutorial article]().
 
@@ -123,4 +123,4 @@ If you prefer to check the extended GreetingsBot by yourself you can find it in 
 
 ## What's next?
 
-You can continue reading [here]() to learn how to extract information from user input and how to create complex conversation flows with Xatkit. You can also check this [tutorial article](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow) to see how to configure Xatkit to use an advanced *intent recognition* service like [Google DialogFlow](https://dialogflow.com/). If you want to learn more about other messaging services that can be used to deploy the bot you can check this [tutorial article](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Deploying-on-Slack).
+You can continue reading [here]() to learn how to extract information from user input and how to create complex conversation flows with Xatkit. You can also check this [tutorial article](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow) to see how to configure Xatkit to use an advanced *intent recognition* service like [Google DialogFlow](https://dialogflow.com/). If you want to learn more about other messaging services that can be used to deploy the bot you can check this [tutorial article](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack).
