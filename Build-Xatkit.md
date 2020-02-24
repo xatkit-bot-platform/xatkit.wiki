@@ -80,7 +80,7 @@ The `xatkit/build.sh` command provides several options that allows to build part
 
 After a few minutes, this command creates the following directories:
 
-- `xatkit/build/*`: contains the built artifacts (if `--product` has been specified). The content of this directory is a fully working Xatkit installation (similar to the released bundles available [here](https://github.com/xatkit-bot-platform/xatkit-releases/releases)).
+- `xatkit/build/*`: contains the built artifacts (if `--product` has been specified). The content of this directory is a fully working Xatkit installation containing a set of preset platforms.
 - `xatkit/build/update-site`: contains a zipped update-site that can be used to install the Xatkit editors in Eclipse (if `--eclipse` has been specified)
 
 4- Setup the local build environment variable
@@ -138,13 +138,13 @@ Open your browser and navigate to http://localhost:5000/admin to test your deplo
 
 *XDK Tip: check the Greetings Bot definition*
 
-> The deployed bot is defined in `xatkit/build/examples/GreetingsBots/GreetingsBot`. It contains basic intents and execution rules to test that the installation is working. You can check the [tutorial](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Getting-Started) to learn how bots are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki) for additional information on Xatkit capabilities. See also how to [use a real NLP such as DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow) instead of the default plain regular expressions based intent matching used in this test example. 
+> The deployed bot is defined in `xatkit/build/examples/GreetingsBots/GreetingsBot`. It contains basic intents and execution rules to test that the installation is working. You can check the [tutorial](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) to learn how bots are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit/wiki) for additional information on Xatkit capabilities. See also how to [use a real NLP such as DialogFlow](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow) instead of the default plain regular expressions based intent matching used in this test example. 
 
 ![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-dev/img/greetings-bot-chatbox-example.png)
 
 ## Build the latest development version
 
-The `git submodule update` command fetches the Xatkit repositories at the commit corresponding to the latest release. If you want to contribute to Xatkit you probably want to work on the latest development version. To do so you can run the following command:
+The `git submodule update` command fetches the Xatkit repositories at the commit corresponding to the latest stable version of Xatkit. If you want to contribute to Xatkit you probably want to work on the latest development version. To do so you can run the following command:
 
 ```bash
 git submodule foreach 'git checkout master'
