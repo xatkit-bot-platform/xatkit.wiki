@@ -1,24 +1,15 @@
-This article details the contents of [Xatkit releases](https://github.com/xatkit-bot-platform/xatkit-releases/releases), how to install the framework, and how to check it is correctly configured.
+This article details the artifacts created by Xatkit's build, how to install the framework, and how to check it is correctly configured. If you need more information on building Xatkit you can check [this article](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit).
 
 **Objectives**
-- Understand Xatkit releases' contents
+- Understand the artifacts created by Xatkit build
 - Install Xatkit and the Eclipse plugins
 - Run and deploy the example bot
 
-# Xatkit releases
+# Xatkit Build Artifacts
 
-Xatkit releases can be accessed on the [*releases* page of the xatkit-releases project](https://github.com/xatkit-bot-platform/xatkit-releases/releases). Each release contains two artifacts:
-- **xatkit_X.Y.Z.zip**: the Xatkit runtime bundled with a list of preset platforms. The Xatkit runtime runs your digital assistants, store logs and monitoring information, and manages your assistant's deployment and life-cycle. 
-- **xatkit-update-site_X.Y.Z.zip**: an Eclipse update site containing the Xatkit language editors. The editors allows to define intent libraries, platform specifications, and mix them in complex execution logic that can be executed by the Xatkit runtime. 
-
-In addition, each release contains the following information as part of its description:
-- A **release summary** highlighting the important updates, bugs fixed, and new features.
-- The **list of platforms bundled** with the release, with links to the corresponding Github repositories.
-- A link to an **online version of the Eclipse update site** that can be used to install/update Xatkit Eclipse plugins.
-- A detailed **changelog**
-
-*Xatkit Tip: release frequency*
-> Xatkit is released every month (typically on the first Monday). Development versions can be downloaded using the [Xatkit Development Toolkit (XDK)](https://github.com/xatkit-bot-platform/xatkit-dev).
+Xatkit build process creates two artifact at the root of the `xatkit` directory:
+- **xatkit/build**: the Xatkit runtime bundled with a list of preset platforms. The Xatkit runtime runs your digital assistants, store logs and monitoring information, and manages your assistant's deployment and life-cycle. 
+- **xatkit/update-site**: an Eclipse update site containing the Xatkit language editors. The editors allows to define intent libraries, platform specifications, and mix them in complex execution logic that can be executed by the Xatkit runtime. 
 
 # Install Xatkit
 
@@ -37,13 +28,9 @@ Xatkit is also tested on *Ubuntu 18.04.2*, other Linux distributions are not off
 
 ## Install Xatkit Runtime
 
-1- Download the `xatkit_X.Y.Z.zip` and `xatkit-update-site_X.Y.Z.zip` files from Xatkit [latest release](https://github.com/xatkit-bot-platform/xatkit-releases/releases).
+1- [Build the latest version of Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
 
-2- Unzip `xatkit_X.Y.Z.zip`. This should create a directory named `xatkit`.
-
-(*Note*: some releases may create a directory named `build` instead of `xatkit`, you can safely rename it if needed)
-
-3- Setup the environment variables
+2- Setup the environment variables
 
 **Windows**
 
@@ -64,7 +51,7 @@ chmod +x xatkit-install-linux.sh
 ./xatkit-install-linux.sh
 ```
 
-*Note*: the `sed` command is required for Xatkit 3.0.0 because end of line characters were wrongly encoded in the released zip (see [this issue](https://github.com/xatkit-bot-platform/xatkit-releases/issues/12) for more information).
+*Note*: the `sed` command may be required if there is a mismatch between your local EOL character and the one on the repository (see [this issue](https://github.com/xatkit-bot-platform/xatkit/issues/12) for more information).
 
 *Xatkit Tip: check your environment variables*
 
@@ -78,12 +65,9 @@ chmod +x xatkit-install-linux.sh
 
 1- Open your Eclipse installation and navigate to `Help > Install New Software > Add > Archive`.
 
-2- Select the zipped update site `xatkit-update-site_X.Y.Z.zip` downloaded previously. The update site contains a single feature grouping the different language editors. Select it and press `Next`.
+2- Select the zipped update site located in `xatkit/update-site`. The update site contains a single feature grouping the different language editors. Select it and press `Next`.
 
 ![Eclipse Install Dialog](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-dev/img/install-eclipse.png)
-
-*Xatkit Tip: online update site*
-> Each release contains a link to an update-site URL you can use instead of the zipped one. 
 
 3- A warning pop-up will appear, asking if you are sure you want to install unsigned content, click on `Install Anyway`.
 
@@ -101,7 +85,7 @@ cd ../examples/GreetingsBot
 echo 'xatkit.server.public_url = http://example.com' >> GreetingsBot.properties
 ```
 
-This will make the bot available at the specified URL. Note that the [Xatkit wiki](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Options) provides additional options to configure the server (platform-specific options are also available in the corresponding platform page in the wiki)
+This will make the bot available at the specified URL. Note that the [Xatkit wiki](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options) provides additional options to configure the server (platform-specific options are also available in the corresponding platform page in the wiki)
 
 ## Run your first Xatkit bot
 
@@ -123,7 +107,7 @@ chmod +x start-xatkit-linux.sh
 ./start-xatkit-linux.sh ../examples/GreetingsBot/GreetingsBot.properties
 ```
 
-*Note*: the `sed` command is required for Xatkit 3.0.0 because end of line characters were wrongly encoded in the released zip (see [this issue](https://github.com/xatkit-bot-platform/xatkit-releases/issues/12) for more information).
+*Note*: the `sed` command may be required if there is a mismatch between your local EOL character and the one on the repository (see [this issue](https://github.com/xatkit-bot-platform/xatkit/issues/12) for more information).
 
 The console will log some initialization information, and after a few seconds you should see the following message:
 
@@ -137,9 +121,9 @@ Open your browser and navigate to http://localhost:5000/admin to test your deplo
 
 *XDK Tip: check the Greetings Bot definition*
 
-> The deployed bot is defined in `xatkit/examples/GreetingsBot`. It contains basic intents and execution rules to test that the installation is working. You can check the [tutorial](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Getting-Started) to learn how bots are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki) for additional information on Xatkit capabilities.  Note that the Greetings Bot relies on regular expressions to process user inputs, you can take a look at [this tutorial article]() to empower your bots with advanced Natural Language Processing and Machine Learning intent extraction.
+> The deployed bot is defined in `xatkit/examples/GreetingsBot`. It contains basic intents and execution rules to test that the installation is working. You can check the [tutorial](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) to learn how bots are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit/wiki) for additional information on Xatkit capabilities.  Note that the Greetings Bot relies on regular expressions to process user inputs, you can take a look at [this tutorial article]() to empower your bots with advanced Natural Language Processing and Machine Learning intent extraction.
 
-![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-releases/img/greetings-bot-chatbox-example.png)
+![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-chatbox-example.png)
 
 # Deploy Xatkit as a systemd service (Optional)
 
