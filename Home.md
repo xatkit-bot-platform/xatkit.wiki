@@ -98,7 +98,7 @@ If you experience any issue with Xatkit you can open an issue on [our tracker](h
 
 ## Contributing
 
-You want to contribute to Xatkit? We would love to hear from you and provide all the assistance we can! Any contribution is appreciated. And it [doesn't even need to be a code contribution](https://livablesoftware.com/5-ways-to-thank-open-source-maintainers/), just spreading the word and/or starring and watching this repo will be useful!. 
+Do you want to contribute to Xatkit? We would love to hear from you and provide all the assistance we can! Any contribution is appreciated. And it [doesn't even need to be a code contribution](https://livablesoftware.com/5-ways-to-thank-open-source-maintainers/), just spreading the word and/or starring and watching this repo will be useful!. 
 
 Feel free to [reach out](mailto:admin@xatkit.com) to share with us any idea you may have (e.g. creating a new platform).
 
