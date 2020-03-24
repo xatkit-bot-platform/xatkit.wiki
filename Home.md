@@ -98,8 +98,8 @@ If you experience any issue with Xatkit you can open an issue on [our tracker](h
 
 ## Contributing
 
-You want to contribute to Xatkit? We would love to hear from you and provide all the assistance we can! To ease the process we have created the [*Xatkit Development Toolkit* (XDK)](https://github.com/xatkit-bot-platform/xatkit-dev), an all-in-one repository to build, test, and bundle Xatkit.
+You want to contribute to Xatkit? We would love to hear from you and provide all the assistance we can! Any contribution is appreciated. And it [doesn't even need to be a code contribution](https://livablesoftware.com/5-ways-to-thank-open-source-maintainers/), just spreading the word and/or starring and watching this repo will be useful!. 
 
-You can use the XDK to clone the Xatkit repositories and add your awesome contributions. Once you are ready, you can open a pull-request on the repository you updated and we will be happy to review your code and help you!
+Feel free to [reach out](mailto:admin@xatkit.com) to share with us any idea you may have (e.g. creating a new platform).
 
-You have created a brand new platform for Xatkit? You can [contact us](mailto:admin@xatkit.com) and we will take a look at it! If you want to increase the visibility of your contribution we can create a dedicated repository for it in the Xatkit organization on Github.
+And don't forget to let us know if you're using Xatkit. We are always very interested in knowing how people are using Xatkit and how we can better serve them.
