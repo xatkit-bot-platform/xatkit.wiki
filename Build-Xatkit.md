@@ -22,6 +22,7 @@ The XDK is also tested on *Ubuntu 18.04.2*, other Linux distributions are not of
 
 ```bash
 git clone https://github.com/xatkit-bot-platform/xatkit.git
+cd xatkit
 git submodule update --init --recursive
 ```
 
