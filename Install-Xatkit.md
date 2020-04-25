@@ -1,4 +1,4 @@
-This page details how to build Xatkit from sources. 
+This page details how to build and install Xatkit from sources. 
 
 ## Requirements
 
