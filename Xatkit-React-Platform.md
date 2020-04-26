@@ -1,7 +1,7 @@
 [![License Badge](https://img.shields.io/badge/license-EPL%202.0-brightgreen.svg)](https://opensource.org/licenses/EPL-2.0)
 [![Build Status](https://travis-ci.com/xatkit-bot-platform/xatkit-react-platform.svg?branch=master)](https://travis-ci.com/xatkit-bot-platform/xatkit-react-platform)
 
-Receive and send messages from our [React-based chat component](https://github.com/xatkit-bot-platform/xatkit-react).
+Receive and send messages from our [React-based chat component](https://github.com/xatkit-bot-platform/xatkit-chat-widget).
 
 The React platform is a concrete implementation of the [*ChatPlatform*](https://github.com/xatkit-bot-platform/xatkit-chat-platform).
 
@@ -12,15 +12,15 @@ The React platform defines the following providers:
 | Provider                   | Type  | Context Parameters | Description                                                  |
 | -------------------------- | ----- | ------------------ | ------------------------------------------------------------ |
 | ChatProvider | Intent | - `chat.channel`: the identifier of the channel that sent the message<br/> - `chat.username`: the name of the user that sent the message<br/> - `chat.rawMessage`: the raw message sent by the user (before NLP processing) | Receive messages from a communication channel and translate them into Xatkit-compatible intents (*inherited from [ChatPlatform](https://github.com/xatkit-bot-platform/xatkit-chat-platform)*) |
-| ReactIntentProvider | Intent | - `react.channel`: the identifier of the react channel that sent the message<br/> - `react.username`: the name of the react user that sent the message<br/> - `react.rawMessage`: the raw message sent by the user (before NLP processing)<br/> | Receive messages from the react component and translates them into Xatkit-compatible intents. Note that `react.channel`, `react.username`, and `react.rawMessage` contain the same values as `chat.channel`, `chat.username`, and `chat.rawMessage` |
+| ReactIntentProvider | Intent | - `react.channel`: the identifier of the react channel that sent the message<br/> - `react.username`: the name of the react user that sent the message<br/> - `react.rawMessage`: the raw message sent by the user (before NLP processing)<br/>- `react.hostname`: the hostname of the page where the bot is accessed<br/>- `react.url`: the url of the page where the bot is accessed<br/>- `react.origin`: the origin of the page where the bot is accessed | Receive messages from the react component and translates them into Xatkit-compatible intents. Note that `react.channel`, `react.username`, and `react.rawMessage` contain the same values as `chat.channel`, `chat.username`, and `chat.rawMessage` |
 | ReactEventProvider | Event | - | Receive non-textual events from the react component and translates them into Xatkit-compatible events. |
 
 ### ReactEventProvider Events
 
-| Event         | Context | Parameters                                                   | Description                                                  |
-| ------------- | ------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Client_Ready  | `react` | - `channel` (**String**): the identifier of the react channel associated to the new client | Event sent when a new react client connects to the Xatkit. **Note**: this event sets the context parameter `react.channel`, allowing to use a `Reply` action to post a message in response. |
-| Client_Closed | `react` | - `channel` (**String**): the identifier of the react channel associated to the closed client | Event sent when a react client disconnects from Xatkit. **Note**: this event sets the context parameter `react.channel`, but **does not ensure that a `Reply` action invocation as a response to this event will be successful**. |
+| Event         | Context                                       | Parameters                                                   | Description                                                  |
+| ------------- | --------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Client_Ready  | - `react`<br/>- `react_ready` (*lifespan 2*)  | - `react.channel` (**String**): the identifier of the react channel associated to the new client | Event sent when a new react client connects to the Xatkit. **Note**: this event sets the context parameter `react.channel`, allowing to use a `Reply` action to post a message in response. |
+| Client_Closed | - `react`<br/>- `react_closed` (*lifespan 2*) | - `react.channel` (**String**): the identifier of the react channel associated to the closed client | Event sent when a react client disconnects from Xatkit. **Note**: this event sets the context parameter `react.channel`, but **does not ensure that a `Reply` action invocation as a response to this event will be successful**. |
 
 ## Actions
 
@@ -33,6 +33,7 @@ The React platform defines the following providers:
 | EnumerateList | - `list` ([**List**](https://docs.oracle.com/javase/7/docs/api/java/util/List.html)): the list to enumerate | A String presenting the provided `list` as an enumeration | String | Creates an enumeration from the provided `list`. This actions relies on `Object.toString()` to print each item's content |
 | EnumerateList | - `list` ([**List**](https://docs.oracle.com/javase/7/docs/api/java/util/List.html)): the list to enumerate<br/> - `formatter` ([**Formatter**](https://xatkit-bot-platform.github.io/xatkit-runtime-docs/releases/snapshot/doc/com/xatkit/core/platform/Formatter.html) the formatter used to print each item | A String presenting the provided `list` as an enumeration formatted with the given `formatter` | String | Creates an enumeration from the provided `list`. This action relies on the provided `formatter` to print each item's content |
 | ToggleDarkMode | - | `null` | `null` | Notifies the client to enable/disable dark mode |
+| Wait | - `delay` (**Integer**): the delay to wait | `null` | `null` | Pauses the execution for the given `delay`. |
 
 ## Options
 
