@@ -1,15 +1,18 @@
 # Pages
+
 - [Home](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Home)
 - [Xatkit Options](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Options)
 - [Xatkit Processors](https://github.com/xatkit-bot-platform/xatkit/wiki/Processors)
 
 # Tutorial
-- [Installation](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Installation)
-- [Getting Started](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Getting-Started)
-- [Deploying on Slack](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Deploying-on-Slack)
+
+- [Installation](https://github.com/xatkit-bot-platform/xatkit/wiki/Installation)
+- [Getting Started](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started)
+- [Deploying on Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack)
 - [Integrating DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
 
 # Platforms
+
 - [*Xatkit Chat Platform*](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Chat-Platform)
 - [Xatkit Slack Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Slack-Platform)
 - [Xatkit Discord Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Discord-Platform)
@@ -26,5 +29,6 @@
 - [Xatkit Zapier Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
 
 # Developer Resources
+
 - [REST API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
 - [Build Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
