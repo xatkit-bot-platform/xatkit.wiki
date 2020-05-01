@@ -100,8 +100,6 @@ Our example defines 4 states:
 
 We now have defined the intents and the execution logic of our bot. The last step we need to perform is to deploy it. Open `GreetingsBot.properties`, this file contains the configuration elements required to deploy the developed bot:
 
-![Greetings Bot Properties File](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-properties-eclipse.png)
-
 Our configuration file contains 3 properties:
 
 - `xatkit.execution.model` is mandatory, and specifies the path of the **compiled execution** file to run. In our example the path is provided as a relative path, but absolute paths are also supported. Note that relative path are relative to the `.properties` location.
