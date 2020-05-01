@@ -55,7 +55,6 @@ cd xatkit-dev
 
 > Open your bash interpreter and check that `echo $XATKIT_DEV` prints the path of the `xatkit` directory. If the printed value is empty you need to close your interpreter and open it again, the newly created environment variables will be reloaded.
 
-
 3- Build Xatkit projects
 
 ```bash
@@ -65,7 +64,7 @@ cd xatkit-dev
 The `xatkit/build.sh` command provides several options that allows to build part of Xatkit:
 
 - `-- all`: builds all the xatkit components (similar to --metamodels --runtime --eclipse --platforms --libraries)
-- `--metamodels`:	pull and build xatkit-metamodels (the xatkit metamodels used by the execution engine and the editors)
+- `--metamodels`:    pull and build xatkit-metamodels (the xatkit metamodels used by the execution engine and the editors)
 - `--runtime`: build `xatkit-runtime`
 - `--eclipse`: build `xatkit-eclipse`
 - `--platforms`: build all the platforms located in `xatkit-dev/src/platforms` (including custom platforms created from scratch, and platforms not bundled with the base distribution)
@@ -77,7 +76,7 @@ The `xatkit/build.sh` command provides several options that allows to build part
 
 *XDK Tip: rebuild single platforms*
 
->Rebuilding a single platform can be done with `./build.sh --platform=<platform directory name> --product`. Your `build` directory will be updated with the latest version of the built platform.
+> Rebuilding a single platform can be done with `./build.sh --platform=<platform directory name> --product`. Your `build` directory will be updated with the latest version of the built platform.
 
 After a few minutes, this command creates the following directories:
 
@@ -176,4 +175,3 @@ git submodule update --init --recursive
 ```
 
 Open your browser and navigate to http://localhost:5000/admin to test your deployed chat bot!
-
