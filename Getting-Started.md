@@ -27,7 +27,7 @@ A Xatkit project is composed of *3 different types of files*:
 
 ## GreetingsBot Intent Library
 
-Open `GreetingsBot-Lib.intent`. A pop-up may appear asking if you want to convert the project to a Xtext project. You can confirm it and the following editor will show up:
+Open `GreetingsBot.intent`. A pop-up may appear asking if you want to convert the project to a Xtext project. You can confirm it and the following editor will show up:
 
 ![GreetingsBot Library](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-library-editor-eclipse.png)
 
@@ -41,15 +41,15 @@ The rest of the file is composed of two **intents** that represent the user inte
 
 ## GreetingsBot Execution Model
 
-Open `GreetingsBot-Ex.execution`. The following editor will show up:
+Open `GreetingsBot.execution`. The following editor will show up:
 
 ![Greetings Bot Execution Model](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-execution-editor-eclipse.png)
 
-Execution models contains 3 sections:
+Execution models contain 3 sections:
 
 - a set of **library and platform imports** that define what are the *intent libraries* and *platforms* used by the bot
 - at least one **use provider** clause that specifies what inputs the bot will listen to
-- a set of **execution rules** binding user *intents* to actions (execution rules also support additional constructs that are not covered in this tutorial)
+- a **state machine** defining the set of states (and transitions among them) the chatbot will execute depending on the user *intents* (and *events*).
 
 ### Imports
 
@@ -71,12 +71,26 @@ The GreetingsBot uses a single provider: `ChatPlatform.ChatProvider`. This means
 
 > The **intent providers** take care of parsing and extracting the *intents* from the user input. The concrete technology used to perform such parsing is defined in the configuration file. You can forget about intent extraction and natural language parsing and focus on what really matters: the specification of your bot!
 
-### Execution Rules
+### States
 
-Our example defines 3 execution rules:
+Each state in the execution language contains 3 sections
 
-- The first two ones bind the intents defined in `GreetingsBot-Lib.intent` to *ChatPlatform*'s `Reply` actions, that are simple actions allowing to post a message as a reply to a user input.
-- The third one is triggered when the `Default_Fallback_Intent` is received. This intent is defined in the `CoreLibrary`, and is returned when the underlying intent recognition engine does not find any intent corresponding to the user input. We also bind it to a `Reply` action, with the dedicated message `"Sorry I didn't get it"`.
+- **Body** (*optional*): the bot reaction, executed when entering the state.
+- **Next** (*mandatory*): the outgoing transitions defined as *condition –> State.* The conditions are evaluated when an event/intent is received, and if a transition is navigable the execution engine moves to the specified state (and executes its body, etc). Note that **transition conditions can be as complex as you want.**  And they are real guards, meaning that if the entire condition is not true the transition is not navigable, and the engine will stay in the same state.
+- **Fallback** (*optional*): **local fallbacks made easy.** This section can contain arbitrary code (as the *Body* section) that will be executed if the engine cannot find a navigable transition.
+
+An execution model also contains 2 special states:
+
+- **Init**: a regular state that is entered when the user session is created. It can contain a *Body*, *Next*, and *Fallback* section.
+- **Default_Fallback**: a state that can **only contain a Body section**, and cannot be the target of a transition. This state represents the default fallback code to execute when there is no local fallback defined in a state. This state can be used to print a generic error message (*“Sorry I didn’t get it*“), while local fallback can print a custom message tailored to the current state (“*Please reply by yes or no*“).
+
+Finally, states can define a **single wildcard transition** (using the reserved character *_* as the transition condition) that will be automatically navigated when the state’s body has been computed. This allows us to **modularize the execution logic** and reuse the same code in multiple places. See the detailed example below that shows a simple bot that just replies to the Hello intent above, asks for the user name and says hello to her (this example bot is supposed to be displayed via our [React-based chat widget](https://github.com/xatkit-bot-platform/xatkit-chat-widget)):
+
+Our example defines 4 states:
+
+- A init state that redirects the bot execution depending on the intent matching the user utterance
+- Two states in charge of responding to each intent. In this simple example they just reply to the user. 
+- The last one is the Default fallback that just informs the user the bot was unable to understand the input text.
 
 *Xatkit Tip: multiple actions*
 
