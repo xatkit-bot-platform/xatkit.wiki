@@ -35,3 +35,4 @@
 
 - [REST API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
 - [Build Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
+- [Deploy a bot behind a reverse proxy](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploy-a-Xatkit-bot-behind-a-reverse-proxy)
