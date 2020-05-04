@@ -1,0 +1,3 @@
+Xatkit does not support HTTPS out of the box. We recommend to use a dedicated server with HTTPS enabled, and [configure it to redirect public URLs to Xatkit bots](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploy-a-Xatkit-bot-behind-a-reverse-proxy).
+
+The [Certbot page](https://certbot.eff.org/) contains all the required information to configure a server and enable HTTPS support. Note that Certbot supports several server providers (apache, nginx, etc).
