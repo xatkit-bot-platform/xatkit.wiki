@@ -16,6 +16,8 @@ sudo rm /etc/nginx/sites-enabled/default
 ```bash
 sudo touch /etc/nginx/sites-available/xatkit.conf
 ```
+> Note that the `sites-available` directory (and the `sites-enabled` one used later in the article) are Debian conventions, you may need to adapt to your specific operating system.
+
 4. Configure the proxy
 ```nginx
 server {
