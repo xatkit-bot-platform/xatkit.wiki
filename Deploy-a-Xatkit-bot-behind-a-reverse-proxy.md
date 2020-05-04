@@ -54,4 +54,6 @@ xatkit.react.public_url = <your base URL>/greetingsbot/server
 
 The server _public URL_ is required to specify the location of the javascript/css files to use, and the react _public URL_ contains the URL used by the web component to connect to the _socket.io_ server. 
 
+> **Warning **the `xatkit.server.public_url` value should _not_ include `/admin`. See [this issue](https://github.com/xatkit-bot-platform/xatkit-react-platform/issues/20) for more information.
+
 Restart your bot, and access it at `<your base URL>/greetingsbot/admin`!
