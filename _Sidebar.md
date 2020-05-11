@@ -20,6 +20,7 @@
 - [Xatkit Log Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Log-Platform)
 - [Xatkit Giphy Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Giphy-Platform)
 - [Xatkit Github Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Github-Platform)
+- [Xatkit REST Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Rest-Platform)
 - [Xatkit WordPress Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-WordPress-Platform)
 
 # Additional Platforms
