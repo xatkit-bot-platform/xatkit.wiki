@@ -6,15 +6,9 @@ This page details how to build and install Xatkit from sources.
 
 - [JDK 8](https://www.java.com/en/download/) (**exact version**). Xatkit requires a JDK to compile the different Xatkit components. Note that the Xatkit engine itself only requires a JRE to run and deploy bots.
 - Git
-- Unzip
 - [Maven](https://maven.apache.org/)
-- *(Optional)* Eclipse Modeling Tools to install and edit Xatkit bots. Xatkit is developed on [Eclipse Modeling 4.11](https://www.eclipse.org/downloads/packages/release/2019-03/r/eclipse-modeling-tools).
 
-**Windows**
-
-- A bash interpreter (we recommend the one bundled with [Git for Windows](https://gitforwindows.org/))
-
-The Xatkit is also tested on *Ubuntu 18.04.2*, other Linux distributions are not officially supported.
+> 📚 If you already have a previous version of Xatkit installed we recommend to also delete the `xatkit` directory from your `.m2` repository. On windows it is located here: `/users/<Username>/.m2/repository/com/xatkit`
 
 ## Installation
 
@@ -29,104 +23,32 @@ git submodule update --init --recursive
 This command will clone several Git repositories under the `xatkit/` directory:
 
 - `xatkit/xatkit-runtime`: the Xatkit execution engine
-- `xatkit/xatkit-eclipse`: the Xatkit Eclipse-based editors
 - `xatkit/xatkit-metamodels/*`: the Xatkit base metamodels
 - `xatkit/platforms/*`: the Xatkit platforms bundled with the base distribution
-- `xatkit/libraries/*`: the Xatkit libraries bundled with the base distribution
 
 Each Git repository contains a maven project that can be imported in your preferred IDE.
 
-2- Setup the environment variables
+2- Build Xatkit projects
 
-**Windows**
-
-Enter `xatkit` and execute the `xatkit/install-windows.bat` file with administrative rights.
-
-**Ubuntu**
-
-Enter `xatkit` and execute `xatkit/install-linux.sh`, e.g. (note the dot `.` and the space before `install-linux.sh`):
-
+Navigate to the root of your `xatkit` directory and run the following command:
 ```bash
-cd xatkit-dev
-. install-linux.sh
+mvn clean install -DskipTests
 ```
 
-*Xatkit Tip: check your environment variables on Windows*
+This will build all the necessary projects to get started with Xatkit. Note that test execution are skipped because they require some additional configuration.
 
-> Open your bash interpreter and check that `echo $XATKIT_DEV` prints the path of the `xatkit` directory. If the printed value is empty you need to close your interpreter and open it again, the newly created environment variables will be reloaded.
-
-3- Build Xatkit projects
-
-```bash
-./build.sh --all --skip-tests --product
-```
-
-The `xatkit/build.sh` command provides several options that allows to build part of Xatkit:
-
-- `-- all`: builds all the xatkit components (similar to --metamodels --runtime --eclipse --platforms --libraries)
-- `--metamodels`:    pull and build xatkit-metamodels (the xatkit metamodels used by the execution engine and the editors)
-- `--runtime`: build `xatkit-runtime`
-- `--eclipse`: build `xatkit-eclipse`
-- `--platforms`: build all the platforms located in `xatkit-dev/src/platforms` (including custom platforms created from scratch, and platforms not bundled with the base distribution)
-- `--platform=<platform directory name>`: build the `<platform directory name>` platform. The provided name must match exactly the name of the platform directory located in `xatkit-dev/src/platforms`
-- `--libraries`: build all the libraries located in `xatkit-dev/src/libraries` (including custom libraries created from scratch, and libraries not bundled with the base distribution)
-- `--library=<library directory name>`: build the `<library directory name>` library. The provided name must match exactly the name of the library directory located in `xatkit-dev/src/libraries`
-- `--skip-tests`: skip the test execution (similar to maven's `-DskipTests`)
-- `--product`: create a *product* version of the bundled artifacts. This option installs the built platforms in `xatkit-dev/build/plugins`, allowing the runtime component to use them. Installed platforms can also be imported in the Eclipse editors.
-
-*Xatkit Tip: rebuild single platforms*
-
-> Rebuilding a single platform can be done with `./build.sh --platform=<platform directory name> --product`. Your `build` directory will be updated with the latest version of the built platform.
-
-After a few minutes, this command creates the following directories:
-
-- `xatkit/build/*`: contains the built artifacts (if `--product` has been specified). The content of this directory is a fully working Xatkit installation containing a set of preset platforms.
-- `xatkit/build/update-site`: contains a zipped update-site that can be used to install the Xatkit editors in Eclipse (if `--eclipse` has been specified)
-
-4- Setup the local build environment variable
-
-Navigate to `xatkit/build` and setup the environment variable for your local Xatkit build. This variable is used to run bots and resolve platform/libraries imports in the Xatkit Eclipse Plugins.
-
-**Windows**
-
-Execute `xatkit-install-windows.bat` with administrative rights.
-
-**Ubuntu**
-
-Execute `. xatkit-install-linux.sh`, again note the dot and the space before the script file name:
-
-```
-cd build
-. xatkit-install-linux.sh
-```
-
-*Xatkit Tip: restart running Eclipse instances*
-
-> You need to restart your Eclipse instance before installing the Xatkit Eclipse Plugins to reload the defined environment variable.
-
-5- Install the update-site in Eclipse
-
-Navigate to `Help > Install New Software > Add > Archive` and select the zipped update site located in `xatkit-dev/update-site`. The update site contains a single feature grouping the different language editors. Select it and press `Next`.
-
-![Eclipse Install Dialog](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/install-eclipse.png)
+> 📚 You can rebuild a single platform by navigating to its root directory and running the same command. Here is an example for the _chat platform_:
+> `cd platforms/xatkit-chat-platform && mvn clean install -DskipTests`
 
 ## Check the Installation
 
-Congratulations! You have now performed all the steps to build your own Xatkit development installation. You can test that everything is correctly setup by navigating to the `xatkit/build/bin` directory and run the preset *GreetingsBot* example using the following command:
-
-**Windows**
+Congratulations! You have now performed all the steps to build your own Xatkit development installation. You can test that everything is correctly setup by navigating to the `xatkit/xatkit-examples/GreetingsBot/GreetingsBot` directory and run the preset *GreetingsBot* example using the following command:
 
 ```bash
-cd bin
-./start-xatkit-windows.sh ../examples/GreetingsBots/GreetingsBot/GreetingsBot.properties
+mvn exec:java -Dexec.mainClass="com.xatkit.example.GreetingsBot"
 ```
 
-**Ubuntu**
-
-```bash
-cd bin
-./start-xatkit-linux.sh ../examples/GreetingsBots/GreetingsBot/GreetingsBot.properties
-```
+> ⚠ Windows users may need to replace `exec.mainClass` with `"exec.mainClass` depending on the command prompt they use.
 
 The console will log some initialization information, and after a few seconds you should see the following message:
 
@@ -136,19 +58,13 @@ You can test your chatbot here http://localhost:5000/admin (note that the bots b
 
 Open your browser and navigate to http://localhost:5000/admin to test your deployed chat bot!
 
-*Xatkit Tip: check the Greetings Bot definition*
-
-> The deployed bot is defined in `xatkit/build/examples/GreetingsBots/GreetingsBot`. It contains basic intents and execution rules to test that the installation is working. You can check the [tutorial](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) to learn how bots are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit/wiki) for additional information on Xatkit capabilities. See also how to [use a real NLP such as DialogFlow](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow) instead of the default plain regular expressions based intent matching used in this test example. 
-
-![Greetings Bot Chatbox](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit-dev/img/greetings-bot-chatbox-example.png)
-
 ## Build the latest development version
 
 The `git submodule update` command fetches the Xatkit repositories at the commit corresponding to the latest stable version of Xatkit. If you want to contribute to Xatkit you probably want to work on the latest development version. To do so you can run the following command:
 
 ```bash
 git submodule foreach 'git checkout master'
-./build.sh --all --skip-tests --product
+mvn clean install -DskipTests
 ```
 
 This will checkout the `master` branch of all the submodules, and build a fresh installation of Xatkit with the latest versions of each repository. 
@@ -157,7 +73,7 @@ If you want to pull the latest updates of Xatkit you can run the following comma
 
 ```bash
 git submodule update --recursive
-./build.sh --all --skip-tests --product
+mvn clean install -DskipTests
 ```
 
 ## TL;DR
@@ -168,10 +84,9 @@ To deploy a Xatkit example server in Linux running in localhost, run the followi
 git clone https://github.com/xatkit-bot-platform/xatkit.git
 cd xatkit
 git submodule update --init --recursive
-. install-linux.sh
-./build.sh --all --skip-tests --product
-. build/xatkit-install-linux.sh
-./build/bin/start-xatkit-linux.sh  build/examples/GreetingsBots/GreetingsBot/GreetingsBot.properties 
+mvn clean install -DskipTests
+cd xatkit-examples/GreetingsBot/GreetingsBot
+mvn exec:java -Dexec.mainClass="com.xatkit.example.GreetingsBot"
 ```
 
 Open your browser and navigate to http://localhost:5000/admin to test your deployed chat bot!
