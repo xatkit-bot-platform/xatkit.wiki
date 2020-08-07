@@ -1,3 +1,5 @@
+> ⚠ This page is out of date and will be reworked soon.
+
 This article details how to integrate DialogFlow with Xatkit.
 
 **Objectives**
