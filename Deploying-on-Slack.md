@@ -1,3 +1,5 @@
+> ⚠ This page is out of date and will be reworked soon.
+
 This article details how to deploy the [GreetingsBot example](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) on a Slack workspace.
 
 **Objectives**
