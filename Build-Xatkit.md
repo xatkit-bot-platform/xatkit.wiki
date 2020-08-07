@@ -45,6 +45,7 @@ This will build all the necessary projects to get started with Xatkit. Note that
 Congratulations! You have now performed all the steps to build your own Xatkit development installation. You can test that everything is correctly setup by navigating to the `xatkit/xatkit-examples/GreetingsBot/GreetingsBot` directory and run the preset *GreetingsBot* example using the following command:
 
 ```bash
+mvn clean compile
 mvn exec:java -Dexec.mainClass="com.xatkit.example.GreetingsBot"
 ```
 
