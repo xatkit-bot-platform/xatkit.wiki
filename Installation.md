@@ -1,3 +1,5 @@
+> ⚠ This page is out of date and will be reworked soon. Please check our new [build instructions](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit) to install the latest version of Xatkit.
+
 This article details the artifacts created by Xatkit's build, how to install the framework, and how to check it is correctly configured. If you need more information on building Xatkit you can check [this article](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit).
 
 **Objectives**
