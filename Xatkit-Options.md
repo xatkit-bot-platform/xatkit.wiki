@@ -1,3 +1,5 @@
+> ⚠ This page is out of date and will be reworked soon.
+
 Xatkit supports several options that can be set through its *configuration file*. This article describes the available options of the **Xatkit Runtime** component and their possible values (note that platform-specific options are detailed in the platform's wiki articles).
 
 *Xatkit Tip: starting Xatkit from environment variables*
