@@ -1,15 +1,16 @@
-# Pages
+# Installation
 
 - [Home](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Home)
+- [Install Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
 
-# Tutorial
+# Your first bot
 
-- [Installation](https://github.com/xatkit-bot-platform/xatkit/wiki/Installation)
 - [Getting Started](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started)
-- [Deploying on Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack)
 - [Integrating DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
+- [Xatkit DSL](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
 - [Xatkit Options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options)
 - [Xatkit Processors](https://github.com/xatkit-bot-platform/xatkit/wiki/Processors)
+- [Deploying on Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack)
 
 # Core Platforms
 
@@ -29,11 +30,9 @@
 - [Xatkit Twitter Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
 - [Xatkit Zapier Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
 
-# Developer Resources
+# Advanced options
 
-- [REST API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
-- [Build Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
+- [Monitoring API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
 - [Deploy a bot behind a reverse proxy](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploy-a-Xatkit-bot-behind-a-reverse-proxy)
 - [HTTPS Support](https://github.com/xatkit-bot-platform/xatkit/wiki/HTTPS-support)
 - [Using influxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
-- [Xatkit DSL](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
