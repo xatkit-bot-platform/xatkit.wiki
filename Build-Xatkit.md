@@ -30,7 +30,7 @@ Each Git repository contains a maven project that can be imported in your prefer
 
 2- Build Xatkit projects
 
-Navigate to the root of your `xatkit` directory and run the following command:
+Navigate to the root of the `xatkit` directory and run the following command:
 ```bash
 mvn clean install -DskipTests
 ```
