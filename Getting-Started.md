@@ -45,7 +45,13 @@ ReactEventProvider reactEventProvider = new ReactEventProvider(reactPlatform);
 ReactIntentProvider reactIntentProvider = new ReactIntentProvider(reactPlatform);
 ```
 
-In this example we will deploy our bot on a webpage using our [javascript widget](https://github.com/xatkit-bot-platform/xatkit-chat-widget), so we instantiate the corresponding `ReactPlatform`. We also want to receive user intents from the widget, so we construct an instance of `ReactIntentProvider`. Finally, we want our bot to receive _events_ emitted by the widget (e.g. when the connection is ready) to greet the user when she opens the page.
+In this example, we will deploy our bot on a webpage using our [javascript widget](https://github.com/xatkit-bot-platform/xatkit-chat-widget), so we instantiate the corresponding `ReactPlatform`. We also want to receive user intents from the widget, so we construct an instance of `ReactIntentProvider`. Finally, we want our bot to receive _events_ emitted by the widget (e.g. when the connection is ready) to greet the user when she opens the page.
+
+
+## Intent Recognition Providers
+
+Xatkit relies on *intent recognition providers* to translate user inputs into *intents* that can be used by the runtime component to trigger actions. 
+To simplify its configuration, this sample bot just uses a regular expression to match your intent but you could easily configure it to [use a real NLP such as DialogFlow](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow). 
 
 ## Specify the execution flow using states
 
