@@ -1,10 +1,18 @@
-*Get your own smart chatbot. Design your bot once with our low-code tool, deploy it everywhere*
+Xatkit - The easiest way to build advanced bots and chatbots
+======
+
+[![Wiki Badge](https://img.shields.io/badge/doc-wiki-blue)](https://github.com/xatkit-bot-platform/xatkit/wiki)
+[![Twitter](https://img.shields.io/twitter/follow/xatkit?label=Follow&style=social)](https://twitter.com/xatkit)
+
+
+*Get your own smart chatbot. Design your bot once, deploy it everywhere*
 
 Xatkit has been created to reduce boilerplate code, complex API understanding, and technical details to facilitate the definition and deployment of your bots. Xatkit helps you focus on what really matters: **the conversation logic you want to embed in your chatbot**. 
 
-To do so, we have baked a **chatbot-specific definition language** to specify user intentions, receive events (your bots can also be proactive!), and bind them to computable actions following powerful [state machine semantics](https://xatkit.com/chatbot-dsl-state-machines-xatkit-language/). The produced chatbot *specification* is handled by the **Xatkit Runtime Engine**, which automatically manages its deployment and execution. See some [examples](https://xatkit.com/chatbot-examples/) of what you can do with Xatkit!. Reuse the existing platforms (or add your own) to make your bot *talk* with external services (Slack, GitHub, websites,...).
+To do so, we have baked a **chatbot-specific definition language** to specify user intentions, receive events (your bots can also be proactive!), and bind them to computable actions following powerful [state machine semantics](https://xatkit.com/chatbot-dsl-state-machines-xatkit-language/). Our chatbot language is implemented as a [Java Fluent Interface](https://xatkit.com/fluent-interface-building-chatbots-bots/) combining the low-code benefits of using a dedicated chatbot Internal DSL with the full power of Java when you need to write complex bot behaviours. 
 
-![Overview](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/overview.png)
+This chatbot *specification* is then handled by the **Xatkit Runtime Engine**, which automatically manages its deployment and execution. See some [examples](https://xatkit.com/chatbot-examples/) of what you can do with Xatkit!. Reuse the existing platforms (or add your own) to make your bot *talk* with external services (Slack, GitHub, websites,...).
+
 
 ## Quick Start
 
@@ -13,6 +21,7 @@ To do so, we have baked a **chatbot-specific definition language** to specify us
 2- Navigate to `xatkit-examples/GreetingsBots/GreetingsBot` and start the example digital assistant (a basic web-based bot that greets users)
 
 ```bash
+mvn clean compile
 mvn exec:java -Dexec.mainClass="com.xatkit.example.GreetingsBot"
 ```
 
@@ -26,16 +35,18 @@ Open your browser and navigate to http://localhost:5000/admin to test your deplo
 
 ![Greetings Bot Example](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-example-updated.gif)
 
-## What platforms are available in Xatkit?
-
-Xatkit supports over a dozen platforms (and counting) such as Slack, Github, React ... You can find the full list of supported platform in our [wiki](https://github.com/xatkit-bot-platform/xatkit/wiki).
-
 
 ## Create your first bot
 
 Congratulations, you just started your first Xatkit digital assistant!
 
-You can now have a look at the [tutorial](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) to learn how assistants are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit/wiki) for additional information on Xatkit capabilities.
+You can now have a look at the [tutorial](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) to learn how bots are defined with the Xatkit language, or if you are already familiar with it you can take a look at the [documentation](https://github.com/xatkit-bot-platform/xatkit/wiki) for additional information on Xatkit capabilities.
+
+You can also kickstart the process thanks to our pre-configured [Xakit Bot Template](https://github.com/xatkit-bot-platform/xatkit-bot-template).
+
+## What platforms are available in Xatkit?
+
+Your bot will be able to use any of the over a dozen platforms (and counting) available in Xatkit such as Slack, Github, React ... You can find the full list of supported platform in our [wiki](https://github.com/xatkit-bot-platform/xatkit/wiki).
 
 ## Troubleshooting
 
@@ -43,7 +54,7 @@ If you experience any issue with Xatkit you can open an issue on [our tracker](h
 
 ## Contributing
 
-Do you want to contribute to Xatkit? We would love to hear from you. Remember that there are [many ways to support open source projects](https://livablesoftware.com/5-ways-to-thank-open-source-maintainers/) beyond committing code!. Talking about Xatkit, writing documentation, contributing examples,... all are great ways to help us.
+You want to contribute to Xatkit? We would love to hear from you. Remember that there are [many ways to support open source projects](https://livablesoftware.com/5-ways-to-thank-open-source-maintainers/) beyond committing code!. Talking about Xatkit, writing documentation, contributing examples,... all are great ways to help us.
 
 And, of course, if you want/can fix bugs and/or implement new features for Xatkit, do not not hesitate to create a pull-request on the repository you updated and we will be happy to review your code and help you!
 
