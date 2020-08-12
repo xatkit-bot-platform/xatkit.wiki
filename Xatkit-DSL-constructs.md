@@ -1,4 +1,4 @@
-Xatkit embeds an internal Java DSL to ease bot definition. This article presents the key parts of this DSL and how they can be combined. The implementation of the DSL is located in `com.xatkit.dsl` (in _xatkit-runtime_), and the main class of the language is `com.xatkit.dsl.DSL`.
+Xatkit embeds an internal Java DSL to ease bot definition. This article presents the key parts of this DSL and how they can be combined. The implementation of the DSL is located in `com.xatkit.dsl` (in _xatkit-runtime_), and the main class of the language is `com.xatkit.dsl.DSL`. See also [our examples](https://github.com/xatkit-bot-platform/xatkit-examples) and the [Getting Started](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) guide for more info on how to use them. 
 
 ## Top-level methods
 We call _top-level_ methods the static methods that are typically used to start the definition of a bot fragment (intent, state, entities, transition condition, etc).
