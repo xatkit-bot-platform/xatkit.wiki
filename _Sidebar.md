@@ -30,7 +30,7 @@
 - [Xatkit Twitter Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
 - [Xatkit Zapier Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
 
-# Advanced options
+# Advanced Concepts
 
 - [Monitoring API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
 - [Deploy a bot behind a reverse proxy](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploy-a-Xatkit-bot-behind-a-reverse-proxy)
