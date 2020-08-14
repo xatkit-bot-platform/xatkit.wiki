@@ -20,10 +20,9 @@ For instance, you can modify one single property or load a complete .properties 
         Configurations configurations = new Configurations();
         try {
             botConfiguration = configurations.properties(new File(
-                    "\\main\\resources\\castelldefels.properties"));
+                    "\\main\\resources\\mybot.properties"));
         } catch (ConfigurationException e) {
             e.printStackTrace();
-            System.out.println("file not found");
         }
 ```
 
@@ -36,7 +35,6 @@ These options affect Xatkit behavior independently of the selected *intent recog
 
 | Key                      | Values | Description                                                  | Constraint    |
 | ------------------------ | ------ | ------------------------------------------------------------ | ------------- |
-| `xatkit.execution.model` | String | The path of the execution model to run. This path can be relative or absolute. | **Mandatory** |
 | `xatkit.message.delay` | Integer | The delay (in milliseconds) to wait before sending message | Optional (default `0`) |
 |`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `true`) |
 |`xatkit.recognition.preprocessors` | List of comma-separated Strings | The name of the pre-processors to activate for the bot (unqualified class names) | Optional (default: empty list) |
