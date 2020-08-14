@@ -1,6 +1,33 @@
 > ⚠ This page is out of date and will be reworked soon.
 
-Xatkit supports several options that can be set through its *configuration file*. This article describes the available options of the **Xatkit Runtime** component and their possible values (note that platform-specific options are detailed in the platform's wiki articles).
+Xatkit supports several options that can be set through its *Configuration* object. This `botConfiguration` object is passed together with the bot model when running the desired bot.
+
+```java
+ XatkitCore xatkitCore = new XatkitCore(botModel, botConfiguration);
+ xatkitCore.run();
+```
+
+The type of this object is [org.apache.commons.configuration2.Configuration](https://commons.apache.org/proper/commons-configuration/apidocs/org/apache/commons/configuration2/Configuration.html). You can use any of the methods and classes of that Apache library to modify the properties you're interested in. 
+
+For instance, you can modify one single property or load a complete .properties file 
+
+
+```java
+        Configuration botConfiguration = new BaseConfiguration();
+        
+        botConfiguration.setProperty("xatkit.server.port", 5008); //example to change the port
+
+        Configurations configurations = new Configurations();
+        try {
+            botConfiguration = configurations.properties(new File(
+                    "\\main\\resources\\castelldefels.properties"));
+        } catch (ConfigurationException e) {
+            e.printStackTrace();
+            System.out.println("file not found");
+        }
+```
+
+The rest of the article describes the available options of the **Xatkit Runtime** component and their possible values (note that platform-specific options are detailed in the corresponding platforms' wiki articles).
 
 
 ## Core Options
