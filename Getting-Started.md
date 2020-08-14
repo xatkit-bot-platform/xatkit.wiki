@@ -45,7 +45,7 @@ ReactEventProvider reactEventProvider = new ReactEventProvider(reactPlatform);
 ReactIntentProvider reactIntentProvider = new ReactIntentProvider(reactPlatform);
 ```
 
-In this example, we will deploy our bot on a webpage using our [javascript widget](https://github.com/xatkit-bot-platform/xatkit-chat-widget), so we instantiate the corresponding `ReactPlatform`. We also want to receive user intents from the widget, so we construct an instance of `ReactIntentProvider`. Finally, we want our bot to receive _events_ emitted by the widget (e.g. when the connection is ready) to greet the user when she opens the page.
+In this example, we will deploy our bot on a webpage using our [javascript widget](https://github.com/xatkit-bot-platform/xatkit-chat-widget), so we instantiate the corresponding `ReactPlatform`. We also want to receive user intents from the widget, so we construct an instance of `ReactIntentProvider`. Finally, we want our bot to receive _events_ emitted by the widget (e.g. when the connection is ready) to greet the user when she opens the page. Similarly, you could deploy the bot on other platforms, e.g. [on Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Slack-Platform).  
 
 
 ## Intent Recognition Providers
