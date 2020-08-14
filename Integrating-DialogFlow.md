@@ -1,5 +1,3 @@
-> ⚠ This page is out of date and will be reworked soon.
-
 This article details how to integrate DialogFlow with Xatkit.
 
 **Objectives**
@@ -48,11 +46,11 @@ The last step creates credential keys that will be used by Xatkit to authenticat
 *Xatkit Tip: securing your DialogFlow key*
 > The downloaded key gives administration access to your DialogFlow project, **do not share it or upload it on public repositories**.
 
-Your DialogFlow agent is now ready to be used with Xatkit! We are aware that this configuration step can be a bit tedious, so we are working on [automatizing it](https://github.com/xatkit-bot-platform/xatkit-runtime/issues/184) as part of Xatkit deployment process.
+Your DialogFlow agent is now ready to be used with Xatkit!
 
 ## Configure Xatkit
 
-The last step to do in order to use our DialogFlow agent from Xatkit is to update the *configuration file* to tell the *Xatkit Runtime* component where to deploy the bot and give it the required credentials. Open `GreetingsBot.properties`, and add the following lines to it:
+The last step to do in order to use our DialogFlow agent from Xatkit is to update the *configuration file/object* that will be coupled with the XatkitCore object to tell the *Xatkit Runtime* component where to deploy the bot and give it the required credentials. Open `GreetingsBot.properties` (or directly modify the `Configuration` object), and add the following properties:
 
 ```properties
 xatkit.dialogflow.projectId	= <Your agent Project ID>
@@ -61,29 +59,20 @@ xatkit.dialogflow.language = en-US
 xatkit.dialogflow.clean_on_startup = true
 ```
 
-These properties tell Xatkit to use your DialogFlow agent, and provides the path to the JSON credential file downloaded from your service account. Note that the path of the credential file can be absolute or relative. Relative paths are resolved based on the **configuration file directory**.
+These properties tell Xatkit to use your DialogFlow agent, and provides the path to the JSON credential file downloaded from your service account. Note that the path of the credential file can be absolute or relative. 
 
 *Xatkit Tip: clean your agent*
 > The `clean_on_startup` property tells Xatkit to clear the agent before deploying your intents. This is a development feature that ensures the agent always contains the latest version of your intents. Additional DialogFlow-related properties are available on the [Xatkit Options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options#dialogflow-options) page.
 
 ## Test your bot
 
-We now have configured our *GreetingsBot* example to use DialogFlow as its intent recognition provider. To test the new version of the bot you can run the following command and navigate to http://localhost:5000/admin to test your deployed chat bot! Note that the deployment of the bot may take a few seconds because it requires to connect to the DialogFlow API and train the underlying machine learning engine.
-
-```bash
-cd $XATKIT/bin
-./start-xatkit-windows.sh <path to your GreetingsBot.properties file>
-```
+We now have configured our *GreetingsBot* example to use DialogFlow as its intent recognition provider. To test the new version of the bot you can run the bot as usual and navigate to http://localhost:5000/admin to test your deployed chatbot! Note that the deployment of the bot may take a few seconds because it requires to connect to the DialogFlow API and train the underlying machine learning engine (Xatkit will print information on the learning process being performed in the log).
 
 ![Service Account Role](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/dialogflow/greetingsbot-dialogflow-chatbox-example.png)
 
-Your bot is now powered by DialogFlow, and can detect intents from user inputs that are not exactly matching the example sentences defined in your `.intent` file!
+Note how yYour bot is now powered by DialogFlow and can detect intents from user inputs that are not exactly matching the training sentences defined in your bot definition!
 
 ## Takeaways
 
 - To use DialogFlow with Xatkit you need to create a DialogFlow agent for you bot, and update Xatkit configuration file to tell the runtime component to use your agent to deploy intents.
-- **You don't have to update your bot definition**: in this article we didn't change the `.intent` or `.execution` files, the same definition is used to deploy the bot on DialogFlow instead of the default intent recognition provider. This means that you can easily switch from one provider to another, or benchmark which provider better fits your application! 
-
-## What's next?
-
-You can continue reading [here](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack) to learn how to deploy the *GreetingsBot* on other messaging platforms such as Slack. You can also check [this article]() to see how to extract information from user input and how to create complex conversation flows with Xatkit.
+- **You don't have to update your bot definition**: in this article we didn't change the `.java` file, the same definition is used to deploy the bot on DialogFlow instead of the default intent recognition provider. This means that you can easily switch from one provider to another, or benchmark which provider better fits your application! 
