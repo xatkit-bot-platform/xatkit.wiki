@@ -173,6 +173,6 @@ XatkitCore xatkitCore = new XatkitCore(botModel, new BaseConfiguration());
 xatkitCore.run();
 ```
 
-You can test you bot by navigating on `http://localhost:5000`.
+You can test your bot by navigating to `http://localhost:5000`. This port number and many [other configuration options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options) can be modified by playing with the `Configuration`object linked to the `xatkitCore`. 
 
-> 📚 If you want to start a bot from scratch you can check our [Github template repository](https://github.com/xatkit-bot-platform/xatkit-bot-template) containing a preset maven project with the Greetings bot you can easily clone and update.
+> 📚 If you want to start a bot from scratch you can check our [Github template repository](https://github.com/xatkit-bot-platform/xatkit-bot-template) containing a preset maven project with the Greetings bot you can easily clone and update. 
