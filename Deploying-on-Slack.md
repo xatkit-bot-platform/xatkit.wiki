@@ -1,5 +1,3 @@
-> ⚠ This page is out of date and will be reworked soon.
-
 This article details how to deploy the [GreetingsBot example](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) on a Slack workspace.
 
 **Objectives**
@@ -14,7 +12,7 @@ This article details how to deploy the [GreetingsBot example](https://github.com
 
 The *GreetingsBot* we defined in the [previous parts of the tutorial](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) relies on the [ChatPlatform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Chat-Platform) to receive user messages and send replies. In the previous examples we did not configure the *ChatPlatform*, and the bot was deployed by default in a web-based interface that can be accessed at `http://localhost:5000`.
 
-In this article we will see how we can benefit from the abstraction layer provided by the *ChatPlatform* to automatically deploy the *GreetingsBot* on another messaging platform: Slack. This tutorial does not require any coding beyond the definition of some properties in the Xatkit configuration file!
+In this article, we will see how we can benefit from the abstraction layer provided by the *ChatPlatform* to automatically deploy the *GreetingsBot* on another messaging platform: Slack. This tutorial does not require any coding beyond the definition of some properties in the Xatkit configuration file!
 
 *Xatkit Tips: ChatPlatform implementations*
 > The *ChatPlatform* is implemented by several concrete messaging platforms such as Slack, Discord, or our React-based web component. You can check the implementation list on the [ChatPlatform documentation](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Chat-Platform).
@@ -37,11 +35,11 @@ We now need to setup the permissions of our app, to do so navigate to the `OAuth
 
 ![GreetingsBot's Scope Information](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/slack/greetingsbot-scopes.png)
 
-Finally, press `Install App to Workspace` at the top of the page, and select the workspace where you want to install your app. Note that you need to have the permission to install new apps in this workspace.
+Finally, press `Install App to Workspace` at the top of the page, and select the workspace where you want to install your app. Note that you need to have permission to install new apps in this workspace.
 
 ![GreetingsBot's Install Button](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/slack/greetingsbot-install.png)
 
-You app is now installed in your workspace!
+Your app is now installed in your workspace!
 
 ## Configure Xatkit
 
@@ -51,7 +49,7 @@ Navigate to the `OAuth & Permissions` tab of your Slack app, and copy the conten
 
 ![GreetingsBot's OAuth Token](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/slack/greetingsbot-oauth-tokens.png)
 
-You can now open your `GreetingsBot.properties` file and add the following properties to it:
+You can now open your `GreetingsBot.properties` file (or directly modify the `Configuration` object for the bot) and add the following properties to it:
 
 ```properties
 xatkit.slack.token = <Your Slack Token>
@@ -72,12 +70,7 @@ The first property provides the credential token used by Xatkit to interact with
 
 ## Test your bot
 
-We now have configured our *GreetingsBot* example to deploy it on Slack instead of the default web-based chat box. To test the new version of the bot you can run the following command, open your Slack workspace, and start a *direct message* conversation with your bot.
-
-```bash
-cd $XATKIT/bin
-./start-xatkit-windows.sh <path to your GreetingsBot.properties file>
-```
+We now have configured our *GreetingsBot* example to deploy it on Slack instead of the default web-based chat box. To test the new version of the bot just run the bto, open your Slack workspace, and start a *direct message* conversation with your bot.
 
 ![Deployed GreetingsBot on Slack](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/slack/greetingsbot-slack-deployed.png)
 
@@ -86,8 +79,4 @@ Congratulations, your bot is now deployed on Slack!
 ## Takeaways
 
 - You need to create a Slack App to deploy your bot in Slack, and update the Xatkit configuration to provide the corresponding credentials.
-- **You don't have to update your bot definition**: in this article we didn't change the `.intent` or `.execution` files thanks to the abstract [ChatPlatform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Chat-Platform). The same definition is used for the web-based and Slack *GreetingsBot*, this means that you can easily switch from one messaging platform to another, or deploy your bot to multiple platforms! (Note that you can also switch between intent recognition engines as explained in [this article](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow))
-
-## What's next?
-
-You can check [this article](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow) if you want to learn how to integrate powerful intent recognition engines such as DialogFlow in Xatkit. You can also check [this article]() to see how to extract information from user input and how to create complex conversation flows with Xatkit.
+- **You don't have to update your bot definition**: in this article we didn't change the `.java` file thanks to the abstract [ChatPlatform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Chat-Platform). The same definition is used for the web-based and Slack *GreetingsBot*, this means that you can easily switch from one messaging platform to another, or deploy your bot to multiple platforms! (Note that you can also switch between intent recognition engines as explained in [this article](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow))
