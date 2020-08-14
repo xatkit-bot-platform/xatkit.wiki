@@ -2,11 +2,6 @@
 
 Xatkit supports several options that can be set through its *configuration file*. This article describes the available options of the **Xatkit Runtime** component and their possible values (note that platform-specific options are detailed in the platform's wiki articles).
 
-*Xatkit Tip: starting Xatkit from environment variables*
-> Xatkit can be started without a `.properties` file, and use the environment variables to retrieve its property values. This is interesting in a Docker context, where environment variables can be easily set for each Docker instance. In this case the environment variables must be upper cased, `.` must be replaced by `_`, and properties containing relative paths should be refactored into absolute paths. For example, `xatkit.execution.model = ./MyExecutionModel.execution` should be defined as the environment variable `XATKIT_EXECUTION_MODEL = <absolute path to MyExecutionModel.execution>`.
-
-> The only exceptions are `xatkit.libraries.custom.<alias name>` and `xatkit.platforms.custom.<alias name>` that should be replaced by `XATKIT_LIBRARIES_CUSTOM_<alias name>` and `XATKIT_PLATFORMS_CUSTOM_<alias name>` with `<alias names>` *being strictly equal* (including case) to the ones defined in the execution file.  
-
 
 ## Core Options
 
@@ -45,3 +40,9 @@ These options allow to customize the underlying DialogFlow *intent recognition p
 | `xatkit.dialogflow.entity.loading`   | Boolean                                                      | Allows to disable entity loading from the DialogFlow agent. This option is used to reduce the number of queries sent to the DialogFlow API when running Jarvis tests.<br/>**Warning**: disabling entity loading can create consistency issues between the DialogFlow agent and the Jarvis runtime and should be not used in production. <br/>**Note**: this option is automatically set to `false` if `jarvis.dialogflow.clean_on_startup` is `true`. | Optional (default `true`)  |
 | `xatkit.dialogflow.followup.lifespan` | Integer | Allows to change the default lifespan used for followup intent's out contexts | Optional (default `2`) |
 | `xatkit.dialogflow.confidence.threshold` | Float | The confidence threshold used to accept/reject recognized intent based on their confidence score. **Note**: intent containing `any` entities cannot be rejected based on the confidence threshold (these intents typically have low confidence scores) | Optional (default `0`: accept all intents) |
+
+
+*Xatkit Tip: starting Xatkit from environment variables*
+> Xatkit can be started without a `.properties` file, and use the environment variables to retrieve its property values. This is interesting in a Docker context, where environment variables can be easily set for each Docker instance. In this case the environment variables must be upper cased, `.` must be replaced by `_`, and properties containing relative paths should be refactored into absolute paths. For example, `xatkit.execution.model = ./MyExecutionModel.execution` should be defined as the environment variable `XATKIT_EXECUTION_MODEL = <absolute path to MyExecutionModel.execution>`.
+
+> The only exceptions are `xatkit.libraries.custom.<alias name>` and `xatkit.platforms.custom.<alias name>` that should be replaced by `XATKIT_LIBRARIES_CUSTOM_<alias name>` and `XATKIT_PLATFORMS_CUSTOM_<alias name>` with `<alias names>` *being strictly equal* (including case) to the ones defined in the execution file.  
