@@ -49,7 +49,7 @@ mvn clean compile
 mvn exec:java -Dexec.mainClass="com.xatkit.example.GreetingsBot"
 ```
 
-> ⚠ Windows users may need to replace `exec.mainClass` with `"exec.mainClass` depending on the command prompt they use.
+> ⚠ Windows users may need to replace `exec.mainClass` with `"exec.mainClass"` depending on the command prompt they use.
 
 The console will log some initialization information, and after a few seconds you should see the following message:
 
