@@ -66,8 +66,19 @@ These options allow to customize the underlying DialogFlow *intent recognition p
 | `xatkit.dialogflow.followup.lifespan` | Integer | Allows to change the default lifespan used for followup intent's out contexts | Optional (default `2`) |
 | `xatkit.dialogflow.confidence.threshold` | Float | The confidence threshold used to accept/reject recognized intent based on their confidence score. **Note**: intent containing `any` entities cannot be rejected based on the confidence threshold (these intents typically have low confidence scores) | Optional (default `0`: accept all intents) |
 
+## Command Line Arguments
 
-*Xatkit Tip: starting Xatkit from environment variables*
-> Xatkit can be started without a `.properties` file, and use the environment variables to retrieve its property values. This is interesting in a Docker context, where environment variables can be easily set for each Docker instance. In this case the environment variables must be upper cased, `.` must be replaced by `_`, and properties containing relative paths should be refactored into absolute paths. For example, `xatkit.execution.model = ./MyExecutionModel.execution` should be defined as the environment variable `XATKIT_EXECUTION_MODEL = <absolute path to MyExecutionModel.execution>`.
+You can specify Xatkit options as command line arguments, which may be interesting if you want to start multiple versions of the same bot, or to ease the configuration of a Docker image containing your bot. 
+The syntax for command line arguments is as follows: `-D<option key>=<option value>`, as an example, the snippet below will start _MyBot.jar_ on the port 5010 (instead of the default 5000).
 
-> The only exceptions are `xatkit.libraries.custom.<alias name>` and `xatkit.platforms.custom.<alias name>` that should be replaced by `XATKIT_LIBRARIES_CUSTOM_<alias name>` and `XATKIT_PLATFORMS_CUSTOM_<alias name>` with `<alias names>` *being strictly equal* (including case) to the ones defined in the execution file.  
+```bash
+java -Dxatkit.server.port=5010 -jar MyBot.jar
+```
+
+Note that command line arguments can be used for _any_ Xatkit option, including DialogFlow and platform-specific options. Multiple options can be provided with the following syntax:
+
+```bash
+java -D<option1>=<value1> -D<option2>=<value2> [...] -jar MyBot.jar
+```
+
+> ⚠ Command line arguments override the _Configuration_ content. 
