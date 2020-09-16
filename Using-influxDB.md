@@ -34,12 +34,16 @@ xatkit.influx.organization = X
 - You will have to tell the bot which is the "token" to get access the given bucket:
 `
 xatkit.influx.token = yourBucketTokenGoesHere
-`
+` 
 - And last, where to find the influxdb instance, to start the connection:
 `
 xatkit.influx.url = http://localhost:7777
 `
 
+### Finding your token:
+You can find your token following the steps [here](https://docs.influxdata.com/influxdb/v2.0/security/tokens/view-tokens/)
+
+### Sample skeleton for properties file (old)
 A complete (working) properties file example would look like this:
 
 ```
@@ -66,7 +70,7 @@ xatkit.influx.url = http://localhost:7777
 
 ## TL;DR
 - Install influx ([Installing InfluxDB OSS](https://v2.docs.influxdata.com/v2.0/get-started/#start-with-influxdb-oss))
-- Make sure to add the database options in the properties file:
+- Make sure to add the database options in the properties:
 ```
 # Xatkit database options:
 xatkit.database.model = influxDB
