@@ -3,7 +3,7 @@ Xatkit can make use of an influx 2.x database instead of the internal mapDB one.
 ## Requirements
 - A working installation of Xatkit (Check [Build Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit))
 - A working installation of InfluxDB 2.0 or greater ([Installing InfluxDB OSS](https://v2.docs.influxdata.com/v2.0/get-started/#start-with-influxdb-oss))
-> _If you want to use the docker image for influxDB 2.0+ go to: [setup influx for the Xatkit environment (Docker version)](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB/_edit#set-up-influxdb-for-the-xatkit-environment-docker-version)_
+> _If you want to use the docker image for influxDB 2.0+ go to: [setup influx for the Xatkit environment (Docker version)](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB/#set-up-influxdb-for-the-xatkit-environment-docker-version)_
 
 ## Setup the influxdb for the Xatkit environment
 Run `influx setup` to create a primary organization and bucket.
