@@ -40,7 +40,7 @@ InfluxDB should be available at http://localhost:8086
 - Go to http://localhost:8086
 - Set up your initial organization / bucket and [get your token](https://docs.influxdata.com/influxdb/v2.0/security/tokens/view-tokens/)
 
-# Xatkit database options:
+# Xatkit database options
 
 In order to make the bot work with influxDB you will need to set up **ALL** of the following options.
 | OPTION | DEFINITION |
