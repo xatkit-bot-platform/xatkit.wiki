@@ -9,7 +9,7 @@ This article presents the core concepts to define and run bots with Xatkit.
 
 ## Open the *GreetingsBot* example
 
-The GreetingsBot is a bot example embedded with Xatkit (be sure to complete the [installation](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit) first). You can open it in your preferred editor as a maven project by importing `xatkit/xatkit-examples/GreetingsBots/GreetingsBot`.
+The GreetingsBot is a bot example embedded with Xatkit. You can open it in your preferred editor as a maven project by importing `xatkit/xatkit-examples/GreetingsBots/GreetingsBot`.
 
 > ⚠ Your editor needs to support maven projects
 
@@ -31,7 +31,7 @@ val howAreYou = intent("HowAreYou")
                 .trainingSentence("How do you feel?");
 ```
 
-Each intent contains a list of training sentences representing example of user inputs corresponding to the intent to match.
+Each intent contains a list of training sentences representing examples of user inputs corresponding to the intent to match.
 
 > 📚 It is also possible to extract information from user inputs but this will be detailed in a later tutorial.
 
@@ -41,8 +41,8 @@ Now that we have defined our intents we need to setup the _platform(s)_ the bot 
 
 ```java
 ReactPlatform reactPlatform = new ReactPlatform();
-ReactEventProvider reactEventProvider = new ReactEventProvider(reactPlatform);
-ReactIntentProvider reactIntentProvider = new ReactIntentProvider(reactPlatform);
+ReactEventProvider reactEventProvider = reactPlatform.getReactEventProvider();
+ReactIntentProvider reactIntentProvider = reactPlatform.getReactIntentProvider();
 ```
 
 In this example, we will deploy our bot on a webpage using our [javascript widget](https://github.com/xatkit-bot-platform/xatkit-chat-widget), so we instantiate the corresponding `ReactPlatform`. We also want to receive user intents from the widget, so we construct an instance of `ReactIntentProvider`. Finally, we want our bot to receive _events_ emitted by the widget (e.g. when the connection is ready) to greet the user when she opens the page. Similarly, you could deploy the bot on other platforms, e.g. [on Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Slack-Platform).  
@@ -56,7 +56,7 @@ To simplify its configuration, this sample bot just uses a regular expression to
 ## Specify the execution flow using states
 
 We can then create the _states_ representing the bot's execution logic. A Xatkit state contains:
-* An optional _body_ executed when entering the state: this is were we put the reactions of the bot
+* An optional _body_ executed when entering the state: this is where we put the reactions of the bot
 * A mandatory list of _next()_ transitions that are evaluated when a new event is received and specify the next state to move to
 * An optional _fallback_ executed if the received event does not match any transition condition
 
