@@ -48,7 +48,7 @@ sudo systemctl restart nginx
 ```
 
 ## Configure the deployed bot
-The deployed bot needs to know its _public URL_ to properly render the `/admin` page. We can set it in the `.properties` file of the bot:
+The deployed bot needs to know its _public URL_ to properly render the `/admin` page. We can set it in the [`.properties` file](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options) of the bot:
 ```properties
 xatkit.server.public_url = <your base URL>/greetingsbot
 xatkit.react.public_url = <your base URL>/greetingsbot/server
