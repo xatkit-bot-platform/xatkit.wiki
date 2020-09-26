@@ -60,12 +60,6 @@ We can then create the _states_ representing the bot's execution logic. A Xatkit
 * A mandatory list of _next()_ transitions that are evaluated when a new event is received and specify the next state to move to
 * An optional _fallback_ executed if the received event does not match any transition condition
 
-A Xatkit project is composed of *3 different types of files*:
-
-- At least one `.intent` file containing the input matched by the bot
-- An `.execution` file describing the bot's execution logic
-- At least one `.properties` file containing execution-level configuration to deploy the bot
-
 The code below creates the states of our Greetings bot:
 ```java
 /*
@@ -132,12 +126,12 @@ handleWelcome
          * A transition that is automatically navigated: in this case once we have answered the user we
          * want to go back in a state where we wait for the next intent.
          */
-        .moveTo(awaitingInput);
+           .moveTo(awaitingInput);
 
 handleWhatsUp
         .body(context -> reactPlatform.reply(context, "I am fine and you?"))
         .next()
-        .moveTo(awaitingInput);
+           .moveTo(awaitingInput);
 
 
 ```
@@ -152,9 +146,9 @@ val botModel = model()
             .usePlatform(reactPlatform)
             .listenTo(reactEventProvider)
             .listenTo(reactIntentProvider)
-            .state(awaitingInput)
-            .state(handleWelcome)
-            .state(handleWhatsUp)
+            .useState(awaitingInput)
+            .useState(handleWelcome)
+            .useState(handleWhatsUp)
             .initState(init)
             .defaultFallbackState(defaultFallback);
 ```
@@ -169,10 +163,10 @@ val defaultFallback = fallbackState()
 
 Everything is ready, and we can now run our bot by calling the `XatkitCore` class:
 ```java
-XatkitCore xatkitCore = new XatkitCore(botModel, new BaseConfiguration());
-xatkitCore.run();
+XatkitBot xatkitBot = new XatkitBot(botModel, new BaseConfiguration());
+xatkitBot.run();
 ```
 
-You can test your bot by navigating to `http://localhost:5000`. This port number and many [other configuration options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options) can be modified by playing with the `Configuration`object linked to the `xatkitCore`. 
+You can test your bot by navigating to `http://localhost:5000`. This port number and many [other configuration options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options) can be modified by playing with the `Configuration`object linked to the `xatkitBot`. 
 
 > 📚 If you want to start a bot from scratch you can check our [Github template repository](https://github.com/xatkit-bot-platform/xatkit-bot-template) containing a preset maven project with the Greetings bot you can easily clone and update. 
