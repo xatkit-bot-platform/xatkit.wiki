@@ -42,7 +42,7 @@ InfluxDB should be available at http://localhost:8086
 
 # Xatkit database options
 
-In order to make the bot work with influxDB you will need to set up **ALL** of the following options.
+In order to make the bot work with influxDB you will need to set up **ALL** of the following [options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options).
 | OPTION | DEFINITION |
 |---------|------------|
 | xatkit.database.model| influxDB (Default: MapDB) | 
