@@ -8,7 +8,7 @@
 - [Getting Started](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started)
 - [Configuring your bot](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options)
 - [Integrating DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
-- [Adding a bot to your website](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack)
+- [Adding a bot to your website](https://github.com/xatkit-bot-platform/xatkit/wiki/Add-your-bot-to-any-page)
 - [Deploying on Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack)
 
 # The Xatkit DSL
