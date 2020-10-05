@@ -153,7 +153,7 @@ val botModel = model()
             .defaultFallbackState(defaultFallback);
 ```
 
-Note that you need to specify the _init_ state (i.e. the state where the bots starts) as well as the _default fallback_ state (i.e. the state that is executed if there is no fallback defined and a received event doesn't match any transition).
+Note that you need to specify the _init_ state (i.e. the state where the bots starts) as well as the _default fallback_ state (i.e. the state that is executed if there is no fallback defined and a received event doesn't match any transition). You can skip listing the rest of states (and intents) as they are reachable from the initState and transitively added internally.
 
 You can define a simple _default fallback_ using the following snippet:
 ```java
@@ -170,3 +170,4 @@ xatkitBot.run();
 You can test your bot by navigating to `http://localhost:5000`. This port number and many [other configuration options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options) can be modified by playing with the `Configuration`object linked to the `xatkitBot`. 
 
 > 📚 If you want to start a bot from scratch you can check our [Github template repository](https://github.com/xatkit-bot-platform/xatkit-bot-template) containing a preset maven project with the Greetings bot you can easily clone and update. 
+
