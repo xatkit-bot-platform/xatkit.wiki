@@ -39,4 +39,4 @@
 - [Deploy a bot behind a reverse proxy](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploy-a-Xatkit-bot-behind-a-reverse-proxy)
 - [HTTPS Support](https://github.com/xatkit-bot-platform/xatkit/wiki/HTTPS-support)
 - [Using influxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
-- [Testing your bots](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
+- [Testing your bots](https://github.com/xatkit-bot-platform/botium-connector-xatkit)
