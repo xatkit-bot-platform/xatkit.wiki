@@ -1,0 +1,27 @@
+You can add your Xatkit bot to any web page you with thanks to our [Chat Widget](https://github.com/xatkit-bot-platform/xatkit-chat-widget). Go to the docs of the widget to learn about all the ways to customize the rendering of the widget but the TL;DR version is the following
+
+
+- Download [xatkit.min.js](https://raw.githubusercontent.com/xatkit-bot-platform/xatkit-chat-widget/gh-pages/bundles/xatkit.min.js) and [xatkit.min.css](https://raw.githubusercontent.com/xatkit-bot-platform/xatkit-chat-widget/gh-pages/bundles/xatkit.min.css) and add them to the page
+- Add ```<div id="xatkit-chat"></div>``` to the HTML
+- Call the ```renderXatkitWidget```
+
+- Example:
+```html
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My title</title>
+    <link href="./assets/xatkit.min.css" rel="stylesheet">
+</head>
+<body>
+<div id="xatkit-chat"></div>
+<!-- <div id="my-id"></div> -->
+
+<script src="assets/xatkit.min.js"></script>
+<script>
+   xatkit.renderXatkitWidget();
+  //xatkit.renderXatkitWidget(args);
+</script>
+</body>
+</html>
+```
