@@ -16,7 +16,7 @@
 - [Intents, mappings and entities]
 - [States, transitions and sessions]
 - [Default and local fallbacks]
-- [Core Library](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
+- [Core Library](https://github.com/xatkit-bot-platform/xatkit/wiki/Core-Intent-Library)
 
 # NLP in Xatkit
 - [DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
