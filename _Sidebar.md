@@ -31,7 +31,7 @@
 - [Xatkit Giphy Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Giphy-Platform)
 - [Xatkit Github Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Github-Platform)
 - [Xatkit REST Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Rest-Platform)
-- [Community Platforms]
+- [Community Platforms](https://github.com/xatkit-bot-platform/xatkit/wiki/community-driven-platforms)
 
 # Advanced Concepts
 
