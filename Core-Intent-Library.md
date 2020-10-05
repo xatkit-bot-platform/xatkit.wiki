@@ -23,7 +23,7 @@ A couple of examples of predefined intents in the library
 
 ```
 
-##Using the Core Intent Library
+## Using the Core Intent Library
 
 To use any of these intents in your bot you just need to import the library.
 
@@ -41,7 +41,7 @@ Once imported, feel free to add the intents in any state transition. For instanc
 
 Note that we prefix the core library intents with CoreLibrary. 
 
-##Create your own Intent Library
+## Create your own Intent Library
 
 Same as we have created this core library, you can extend or create your own library optimized for the typical intents in your domain.
  
