@@ -8,7 +8,7 @@ This page details how to build and install Xatkit.
 - Git
 - [Maven](https://maven.apache.org/)
 
-> 📚 If you already have a previous version of Xatkit installed we recommend to also delete the `xatkit` directory from your `.m2` repository. On windows it is located here: `/users/<Username>/.m2/repository/com/xatkit`
+> 📚 If you already have a previous version of Xatkit installed we recommend to also delete the `xatkit` directory from your `.m2` repository. On Windows, it is located here: `/users/<Username>/.m2/repository/com/xatkit`
 
 ## Installation
 
@@ -49,7 +49,7 @@ mvn clean compile
 mvn exec:java -Dexec.mainClass="com.xatkit.example.GreetingsBot"
 ```
 
-> ⚠ Windows users may need to replace `exec.mainClass` with `"exec.mainClass"` depending on the command prompt they use.
+> ⚠ Windows users may need to replace `mvn exec:java -D"exec.mainClass"="com.xatkit.example.GreetingsBot"` depending on the command prompt they use.
 
 The console will log some initialization information, and after a few seconds you should see the following message:
 
@@ -77,6 +77,17 @@ git submodule update --recursive
 mvn clean install -DskipTests
 ```
 
+
+## Update specific components development version
+
+If you just want to update a specific component, move to the component's folder and write  
+```bash
+git checkour master
+git pull
+mvn clean install -DskipTests
+```
+
+
 ## TL;DR
 
 To deploy a Xatkit example server in Linux running in localhost, run the following commands:
@@ -92,3 +103,4 @@ mvn exec:java -Dexec.mainClass="com.xatkit.example.GreetingsBot"
 ```
 
 Open your browser and navigate to http://localhost:5000/admin to test your deployed chat bot!
+
