@@ -17,12 +17,13 @@ For instance, you can modify one single property or load a complete .properties 
         
         botConfiguration.setProperty("xatkit.server.port", 5008); //example to change the port
 
-        Configurations configurations = new Configurations();
         try {
-            botConfiguration = configurations.properties(new File(
-                    "\\main\\resources\\mybot.properties"));
+           botConfiguration =
+                   configurations.properties(FinancialsBotSimplified.class.getClassLoader().getResource("bot" +
+                           ".properties"));
         } catch (ConfigurationException e) {
-            e.printStackTrace();
+           e.printStackTrace();
+           System.out.println("file not found");
         }
 ```
 
@@ -82,3 +83,4 @@ java -D<option1>=<value1> -D<option2>=<value2> [...] -jar MyBot.jar
 ```
 
 > ⚠ Command line arguments override the _Configuration_ content. 
+

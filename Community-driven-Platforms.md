@@ -2,9 +2,7 @@ Beyond the *official* platforms (maintained by the Xatkit Core team), there are 
 
 Still, if you're interested in connecting Xatkit with any of them, they could be a great starting point, or at the very least a source of inspiration.
 
-
-
-# Community Platforms
+Check the list of community platforms:
 
 - [Xatkit Discord Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Discord-Platform)
 - [Xatkit Alexa Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Alexa-Platform)
