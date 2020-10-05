@@ -20,7 +20,7 @@
 
 # NLP in Xatkit
 - [DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
-- [NLP.js](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
+- [NLP.js](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-NLP.js)
 - [Language Processors](https://github.com/xatkit-bot-platform/xatkit/wiki/Processors)
 
 # Platforms
