@@ -64,6 +64,22 @@ These properties tell Xatkit to use your DialogFlow agent, and provides the path
 *Xatkit Tip: clean your agent*
 > The `clean_on_startup` property tells Xatkit to clear the agent before deploying your intents. This is a development feature that ensures the agent always contains the latest version of your intents. Additional DialogFlow-related properties are available on the [Xatkit Options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options#dialogflow-options) page.
 
+
+### More details on the Configuration Options
+
+These options allow to customize the underlying DialogFlow *intent recognition provider*. Note that *mandatory* options only concern bots using a DialogFlow *intent recognition provider*.
+
+| Key                                  | Values                                                       | Description                                                  | Constraint                 |
+| ------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------- |
+| `xatkit.dialogflow.projectId`        | String                                                       | The *project ID* of the DialogFlow agent used by the bot | **Mandatory**              |
+| `xatkit.dialogflow.credentials.path` | String                                                       | The path of the DialogFlow's credential file that grants access to the agent (see [here](https://github.com/SOM-Research/jarvis/wiki/Deploying-chatbots) for more information) | **Mandatory**              |
+| `xatkit.dialogflow.language`         | String ([DialogFlow language code](https://cloud.google.com/dialogflow-enterprise/docs/reference/language)) | The language used by the DialogFlow agent                    | Optional (default `en-US`) |
+| `xatkit.dialogflow.clean_on_startup` | Boolean                                                      | Deletes all the registered intents and entities when starting the bot. This option allows to easily (re)-deploy bots under development, but also triggers a full re-training of the underlying agent each time the bot is started. | Optional (default `false`) |
+| `xatkit.dialogflow.intent.loading`   | Boolean                                                      | Allows to disable intent loading from the DialogFlow agent. This option is used to reduce the number of queries sent to the DialogFlow API when running Jarvis tests. <br/>**Warning**: disabling intent loading can create consistency issues between the DialogFlow agent and the Jarvis runtime and should not be used in production.<br/>**Note**: this option is automatically set to `false` if `xatkit.dialogflow.clean_on_startup` is `true`. | Optional (default `true`)  |
+| `xatkit.dialogflow.entity.loading`   | Boolean                                                      | Allows to disable entity loading from the DialogFlow agent. This option is used to reduce the number of queries sent to the DialogFlow API when running Jarvis tests.<br/>**Warning**: disabling entity loading can create consistency issues between the DialogFlow agent and the Xatkit runtime and should be not used in production. <br/>**Note**: this option is automatically set to `false` if `xatkit.dialogflow.clean_on_startup` is `true`. | Optional (default `true`)  |
+| `xatkit.dialogflow.followup.lifespan` | Integer | Allows to change the default lifespan used for followup intent's out contexts | Optional (default `2`) |
+| `xatkit.dialogflow.confidence.threshold` | Float | The confidence threshold used to accept/reject recognized intent based on their confidence score. **Note**: intent containing `any` entities cannot be rejected based on the confidence threshold (these intents typically have low confidence scores) | Optional (default `0`: accept all intents) |
+
 ## Test your bot
 
 We now have configured our *GreetingsBot* example to use DialogFlow as its intent recognition provider. To test the new version of the bot you can run the bot as usual and navigate to http://localhost:5000/admin to test your deployed chatbot! Note that the deployment of the bot may take a few seconds because it requires to connect to the DialogFlow API and train the underlying machine learning engine (Xatkit will print information on the learning process being performed in the log).
