@@ -29,7 +29,7 @@ To use any of these intents in your bot you just need to import the library.
 
 ``` import com.xatkit.library.core.CoreLibrary; ```
 
-Once imported, feel free to add the intents in any state transition. For instance, in this [SimpleQA bot](https://github.com/xatkit-bot-platform/xatkit-examples/tree/master/SimpleQABot) you'll find several examples where Core Library intents are used throughout the bot, as in this case:  
+Once imported, feel free to add the intents in any state transition. For instance, in this [SimpleQA bot](https://github.com/xatkit-bot-platform/xatkit-examples/tree/master/SimpleQABot) you'll find several examples where Core Library intents are used throughout the bot, as for the *Greetings* intent in this case:  
 
 ```java
         awaitingInput
