@@ -6,13 +6,24 @@
 # Your first bot
 
 - [Getting Started](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started)
+- [Configuring your bot](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options)
 - [Integrating DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
-- [Xatkit DSL](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
-- [Xatkit Options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options)
-- [Xatkit Processors](https://github.com/xatkit-bot-platform/xatkit/wiki/Processors)
+- [Adding a bot to your website](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack)
 - [Deploying on Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack)
 
-# Core Platforms
+# The Xatkit DSL
+- [Basic concepts](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
+- [Intents, mappings and entities]
+- [States, transitions and sessions]
+- [Default and local fallbacks]
+- [Core Library](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
+
+# NLP in Xatkit
+- [DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
+- [NLP.js](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
+- [Language Processors](https://github.com/xatkit-bot-platform/xatkit/wiki/Processors)
+
+# Platforms
 
 - [*Xatkit Chat Platform*](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Chat-Platform)
 - [Xatkit Slack Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Slack-Platform)
@@ -20,15 +31,7 @@
 - [Xatkit Giphy Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Giphy-Platform)
 - [Xatkit Github Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Github-Platform)
 - [Xatkit REST Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Rest-Platform)
-
-# Additional Platforms
-
-- [Xatkit Discord Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Discord-Platform)
-- [Xatkit Alexa Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Alexa-Platform)
-- [Xatkit UML Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-UML-Platform)
-- [Xatkit Neo4j Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Neo4j-Platform)
-- [Xatkit Twitter Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
-- [Xatkit Zapier Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
+- [Community Platforms]
 
 # Advanced Concepts
 
@@ -36,3 +39,4 @@
 - [Deploy a bot behind a reverse proxy](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploy-a-Xatkit-bot-behind-a-reverse-proxy)
 - [HTTPS Support](https://github.com/xatkit-bot-platform/xatkit/wiki/HTTPS-support)
 - [Using influxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
+- [Testing your bots](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
