@@ -5,7 +5,7 @@ You can add your Xatkit bot to any web page you with thanks to our [Chat Widget]
 - Add ```<div id="xatkit-chat"></div>``` to the HTML
 - Call the ```renderXatkitWidget```
 
-- Example:
+### Example:
 ```html
 <html lang="en">
 <head>
