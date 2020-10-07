@@ -19,7 +19,7 @@ For instance, you can modify one single property or load a complete .properties 
 
         try {
            botConfiguration =
-                   configurations.properties(FinancialsBotSimplified.class.getClassLoader().getResource("bot" +
+                   configurations.properties(this.getClass().getClassLoader().getResource("bot" +
                            ".properties"));
         } catch (ConfigurationException e) {
            e.printStackTrace();
