@@ -16,7 +16,8 @@ For instance, you can modify one single property or load a complete .properties 
         Configuration botConfiguration = new BaseConfiguration();
         
         botConfiguration.setProperty("xatkit.server.port", 5008); //example to change the port
-
+        
+        Configurations configurations = new Configurations();
         try {
            botConfiguration =
                    configurations.properties(YOURBot.class.getClassLoader().getResource("bot" +
