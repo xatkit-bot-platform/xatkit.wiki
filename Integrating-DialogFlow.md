@@ -15,7 +15,7 @@ If you completed [the previous tutorial](https://github.com/xatkit-bot-platform/
 Xatkit relies on third-party Natural Language Processing (NLP) services to improve the quality of the intent recognition. Specifically, the current version of Xatkit provides full support for Google's [DialogFlow](https://dialogflow.com), an online NLP engine that relies on machine learning to extract *intents* from examples provided as training sentences.
 
 *Xatkit Tip: other NLP libraries*
-> For now Xatkit supports the default regular expression provider as well as DialogFlow, but additional NLP solutions such as [Microsoft's Luis](https://www.luis.ai/home) and [IBM's Watson Assistant](https://www.ibm.com/cloud/watson-assistant/) are planned in the future.
+> For now Xatkit supports the default regular expression provider as well as DialogFlow and [Nlp.js](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-NLP.js), a great alternative especially when looking for a local solution.  Additional NLP solutions such as [Microsoft's Luis](https://www.luis.ai/home) and [IBM's Watson Assistant](https://www.ibm.com/cloud/watson-assistant/) are planned in the future.
 
 ## Create a DialogFlow Agent
 
