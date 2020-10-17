@@ -41,7 +41,7 @@ The next step specifies the permissions given to the created account. Xatkit req
 
 ![Service Account Role](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/dialogflow/greetingsbot-service-account-role.png)
 
-The last step creates credential keys that will be used by Xatkit to authenticate and access your created DialogFlow agent. Press the `Create a key` button at the bottom of the page, select the `JSON` key type from the right panel, and press `Create`. Save the generated key, we will reuse it later to configure Xatkit.
+The last step creates credential keys that will be used by Xatkit to authenticate and access your created DialogFlow agent. Press the `Create a key` button at the bottom of the page, select the `JSON` key type from the right panel, and press `Create`. Save the generated key, we will reuse it later to configure Xatkit. NOTE: if you don't see the `Create a key` button on this page, complete the process and you'll be able to create the keys by going to the list of service accounts for the project and clicking on the `Actions` column for the service account we just created.
 
 *Xatkit Tip: securing your DialogFlow key*
 > The downloaded key gives administration access to your DialogFlow project, **do not share it or upload it on public repositories**.
