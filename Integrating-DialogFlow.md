@@ -29,7 +29,7 @@ Open the configuration page of your created agent, and note the value of the `Pr
 
 ![GreetingsBot DialogFlow Configuration](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/dialogflow/greetingsbot-configuration.png)
 
-Click on the `Service Account` field, this will open the Google Cloud Platform administration page related to your agent. Navigate on `Service Accounts` in the menu, and click on `Create a Service Account` on top of the page. NOTE: if you don't see the `Service Account` field try directly clicking on the  `Project ID`.
+Click on the `Service Account` field, this will open the Google Cloud Platform administration page related to your agent. Navigate on `Service Accounts` in the menu, and click on `Create a Service Account` on top of the page. NOTE: if you don't see the `Service Account` field try directly clicking on the  `Project ID` and then look for the `Service account` in the `IAM & Admin` menu.
 
 ![Create Service Account](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/dialogflow/greetingsbot-service-account.png)
 
