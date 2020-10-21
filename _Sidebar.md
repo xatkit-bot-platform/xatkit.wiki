@@ -14,7 +14,7 @@
 # The Xatkit DSL
 - [Basic concepts](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
 - [Intents and Entities](https://github.com/xatkit-bot-platform/xatkit/wiki/Intents-and-Entities)
-- [States, transitions and sessions]
+- [States, Transitions, and Context](https://github.com/xatkit-bot-platform/xatkit/wiki/States,-Transitions,-and-Context)
 - [Default and local fallbacks]
 - [Core Library](https://github.com/xatkit-bot-platform/xatkit/wiki/Core-Intent-Library)
 
