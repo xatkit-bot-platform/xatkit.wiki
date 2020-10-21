@@ -13,7 +13,7 @@
 
 # The Xatkit DSL
 - [Basic concepts](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
-- [Intents, mappings and entities]
+- [Intents and Entities](https://github.com/xatkit-bot-platform/xatkit/wiki/Intents-and-Entities)
 - [States, transitions and sessions]
 - [Default and local fallbacks]
 - [Core Library](https://github.com/xatkit-bot-platform/xatkit/wiki/Core-Intent-Library)
