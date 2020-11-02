@@ -2,6 +2,21 @@ Xatkit exposes information about a running bot through a REST API. This page det
 
 ## Monitoring API
 
+### Status of the bot
+Provides high-level information on the running bot.
+
+#### Endpoint
+```
+GET /status
+```
+
+#### Response
+```json
+{
+  "status": "alive"
+}
+```
+
 ### List Monitoring Data
 
 Lists **all** the monitoring information.
