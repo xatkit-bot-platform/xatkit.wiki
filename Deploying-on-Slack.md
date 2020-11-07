@@ -1,4 +1,4 @@
-This article details how to deploy the [GreetingsBot example](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) on a Slack workspace.
+This article details how to deploy a Xatkit bot on a Slack workspace using the [GreetingsBot](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started) as an example.
 
 **Objectives**
 - Create a Slack app for your bot
