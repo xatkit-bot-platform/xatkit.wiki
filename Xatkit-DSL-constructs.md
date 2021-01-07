@@ -16,7 +16,7 @@ We call _top-level_ methods the static methods that are typically used to start 
 * Data type methods (e.g. `any()`, `city()`): return an entity representing the data type. This entity can be used to specify the type of a context parameter.
 
 ## Predicates
-* `IntentIs(IntentDefintion intent)`: returns a _Predicate_ that can be used as a transition condition and evaluates a received intent against the provided one.
+* `IntentIs(IntentDefinition intent)`: returns a _Predicate_ that can be used as a transition condition and evaluates a received intent against the provided one.
 * `EventIs(EventDefinition event)`: returns a _Predicate_ that can be used as a transition condition and evaluates a received event against the provided one.
 
 > ⚠ Complex transition conditions (using _Predicate.or(...)_ or _Predicate.and(...)_) involving event/intent comparisons need to *start* with `IntentIs` or `EventIs` otherwise the bot won't be properly deployed.
