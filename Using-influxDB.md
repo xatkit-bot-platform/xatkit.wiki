@@ -50,6 +50,7 @@ In order to make the bot work with influxDB you will need to set up **ALL** of t
 | xatkit.influx.bucket | influxDB bucket that we want to populate with our bot's data |
 | xatkit.influx.organization | influxDB defined organization where the bucket belongs |
 | xatkit.influx.url | Where to find the influxDB database. Default: http://localhost:9999 |
+| xatkit.influx.bot_id | ID of the bot inside the current bucket. Default: xatkitBot |
 
 *Note: By using influxDB, data WON'T be stored in the internal mapDB instance, which means the bot becomes dependant on the influxDB availability to write/store data*
 
