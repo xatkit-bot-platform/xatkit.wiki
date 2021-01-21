@@ -44,11 +44,7 @@ mvn clean install -DskipTests
 ```
 
 
-2. Clone the bot example and navigate to the resources directory by using
-```
-git clone https://github.com/xatkit-bot-platform/xatkit-messenger-bot-examples.git
-cd xatkit-messenger-bot-examples/MessengerBotBasic/src/main/resources
-```
+2. Clone the [FB bot example](https://github.com/xatkit-bot-platform/xatkit-examples/tree/master/MessengerBotBasic) and navigate to the resources directory 
 
 3. Once there, using your preferred text editor, create a file called “bot-private.properties” and copy the following text into it:
 
