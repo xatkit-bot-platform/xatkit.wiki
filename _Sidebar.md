@@ -31,8 +31,15 @@
 - [Xatkit Giphy Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Giphy-Platform)
 - [Xatkit Github Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Github-Platform)
 - [Xatkit REST Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Rest-Platform)
-- [Community Platforms](https://github.com/xatkit-bot-platform/xatkit/wiki/community-driven-platforms)
-
+- [Lab Platforms](https://github.com/xatkit-bot-platform/xatkit/wiki/community-driven-platforms)
+    - [Twitter](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
+    - [FB Messenger](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Facebook-Messenger-Platform)
+    - [Discord](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Discord-Platform)
+    - [Alexa](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Alexa-Platform)
+    - [UML](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-UML-Platform)
+    - [Neo4j](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Neo4j-Platform)
+    - [Zapier](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
+    
 # Advanced Concepts
 
 - [Monitoring API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
