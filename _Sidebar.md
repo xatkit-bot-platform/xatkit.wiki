@@ -39,6 +39,7 @@
     - [UML](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-UML-Platform)
     - [Neo4j](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Neo4j-Platform)
     - [Zapier](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
+    - [Spotify](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Spotify-Platform)
     
 # Advanced Concepts
 
