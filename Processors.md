@@ -25,12 +25,39 @@ Processors are set using their name (see the table below for the list of process
 
 ## Pre-Processors
 
-*There is currently no pre-processor in Xatkit*
+| Name | Description | Requirements |
+|-----|-----|-----|
+|`SpacePunctuationPreProcessor`| Adds spaces around punctuation when needed (e.g. from "?" to " ?"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
 
 ## Post-Processors
 
 | Name | Description | Requirements |
 |-----|-----|-----|
 |`RemoveEnglishStopWords`| Removes English stop words from recognized intent's parameter values that have been extracted from `any` entities. This processor helps normalizing DialogFlow values when using `any` entities. | |
-|`IsEnglishYesNoQuestion`| Sets the context parameter `nlp.isYesNo` to `true` if the user input is a yes/no question, and `false` otherwise | This processor requires [stanford-core-nlp-full-3.9.2](https://stanfordnlp.github.io/CoreNLP/download.html) in the classpath. You can download it on the [Stanford NLP page](https://stanfordnlp.github.io/CoreNLP/download.html). |
-|`EnglishSentiment` | Sets the context parameter `nlp.sentiment` to a value in `["Very Negative", "Negative", "Neutral", "Positive", "Very Positive"]` corresponding to the sentiment extracted from the user input. | This processor requires [stanford-core-nlp-full-3.9.2](https://stanfordnlp.github.io/CoreNLP/download.html) in the classpath. You can download it on the [Stanford NLP page](https://stanfordnlp.github.io/CoreNLP/download.html). |
+|`IsEnglishYesNoQuestion`| Sets the context parameter `nlp.isYesNo` to `true` if the user input is a yes/no question, and `false` otherwise | [See Stanford CoreNLP configuration](#stanford-corenlp-configuration)|
+|`EnglishSentiment` | Sets the context parameter `nlp.sentiment` to a value in `["Very Negative", "Negative", "Neutral", "Positive", "Very Positive"]` corresponding to the sentiment extracted from the user input. | [See Stanford CoreNLP configuration](#stanford-corenlp-configuration) |
+| `TrimParameterValuesPostProcessor` | Removes leading/trailing spaces in extracted parameter values (e.g. from "Barcelona " to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
+| `TrimPunctuationPostProcessor` | Removes punctuation in extracted parameter values (e.g. from "Barcelona!" to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
+
+## Stanford CoreNLP Configuration
+
+Stanford CoreNLP is not embedded by default in Xatkit. This means that you need to manually add the following dependency in your bot's `pom.xml`:
+```xml
+<dependency>
+    <groupId>edu.stanford.nlp</groupId>
+    <artifactId>stanford-corenlp</artifactId>
+    <version>3.9.2</version>
+    <exclusions>
+        <exclusion>
+            <groupId>com.google.protobuf</groupId>
+            <artifactId>protobuf-java</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+```
+
+> 📚 The exclusion rule avoids a dependency conflict with other libraries used in Xatkit with different versions of protobuf.
+
+You also need to download the jar containing the [Stanford CoreNLP models](https://stanfordnlp.github.io/CoreNLP/history.html) and add it to your classpath.
+
+> ❗ Xatkit currently works with CoreNLP `3.9.2`, make sure you select the language model for this specific version to avoid compatibility issues.
