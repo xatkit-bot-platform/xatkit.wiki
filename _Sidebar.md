@@ -15,7 +15,7 @@
 - [Basic concepts](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-DSL-constructs)
 - [Intents and Entities](https://github.com/xatkit-bot-platform/xatkit/wiki/Intents-and-Entities)
 - [States, Transitions, and Context](https://github.com/xatkit-bot-platform/xatkit/wiki/States,-Transitions,-and-Context)
-- [Default and local fallbacks](https://github.com/xatkit-bot-platform/xatkit/wiki/Default-and-Local-Fallback)
+- [Default and Local Fallbacks](https://github.com/xatkit-bot-platform/xatkit/wiki/Default-and-Local-Fallback)
 - [Core Library](https://github.com/xatkit-bot-platform/xatkit/wiki/Core-Intent-Library)
 
 # NLP in Xatkit
