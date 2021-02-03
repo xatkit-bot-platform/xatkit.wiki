@@ -41,7 +41,7 @@ Processors are set using their name (see the table below for the list of process
 
 ## Stanford CoreNLP Configuration
 
-Stanford CoreNLP is not embedded by default in Xatkit. This means that you need to manually add the following dependency in your bot's `pom.xml`:
+Stanford CoreNLP is not embedded by default in Xatkit. Add the following dependencies in your bot's `pom.xml` if you want to use a Stanford CoreNLP processor:
 ```xml
 <dependency>
     <groupId>edu.stanford.nlp</groupId>
@@ -54,10 +54,19 @@ Stanford CoreNLP is not embedded by default in Xatkit. This means that you need 
         </exclusion>
     </exclusions>
 </dependency>
+
+<dependency>
+    <groupId>edu.stanford.nlp</groupId>
+    <artifactId>stanford-corenlp</artifactId>
+    <version>3.9.2</version>
+    <classifier>models</classifier>
+    <exclusions>
+        <exclusion>
+            <groupId>com.google.protobuf</groupId>
+            <artifactId>protobuf-java</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
 ```
 
-> 📚 The exclusion rule avoids a dependency conflict with other libraries used in Xatkit with different versions of protobuf.
-
-You also need to download the jar containing the [Stanford CoreNLP models](https://stanfordnlp.github.io/CoreNLP/history.html) and add it to your classpath.
-
-> ❗ Xatkit currently works with CoreNLP `3.9.2`, make sure you select the language model for this specific version to avoid compatibility issues.
+> 📚 You can use models for specific language by adapting the classifier. For example `<classifier>models-chinese</classifier>` imports the chinese models.
