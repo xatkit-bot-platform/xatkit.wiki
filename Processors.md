@@ -19,7 +19,7 @@ The value of each property is a comma-separated list of processor names (see the
 > [...]
 > Configuration configuration = new BaseConfiguration();
 > // Bot-specific configuration (NLP engine, database, etc)
-> configuration.addProperty(RECOGNITION_PREPROCESSORS_KEY, EnglishSentimentPostProcessor.class.getSimpleName());
+> configuration.addProperty(RECOGNITION_PREPROCESSORS_KEY, "PostProcessor1, PostProcessor2");
 > ```
 
 ## Access Processor Data
