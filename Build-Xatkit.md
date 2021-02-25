@@ -97,7 +97,7 @@ git clone https://github.com/xatkit-bot-platform/xatkit.git
 cd xatkit
 git submodule update --init --recursive
 mvn clean install -DskipTests
-cd xatkit-examples/GreetingsBot/GreetingsBot
+cd xatkit-examples/GreetingsBots/GreetingsBot
 mvn clean compile
 mvn exec:java -Dexec.mainClass="com.xatkit.example.GreetingsBot"
 ```
