@@ -26,3 +26,7 @@ You can add your Xatkit bot to any web page you with thanks to our [Chat Widget]
 ```
 
 Also, you can always just look at the HTML page that displays the bot when [testing your installation](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit) and do the same on your own web page.
+
+### Is your website a WordPress one?
+
+If so, installation is even easier. Just download our [free WordPress chatbot connector plugin](https://xatkit.com/wordpress-chatbot-plugin-xatkit-connector/) and enter your bot URL in the WP plugin configuration options
