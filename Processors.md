@@ -55,6 +55,7 @@ state("myState")
 |`RemoveEnglishStopWords`| Removes English stop words from recognized intent's parameter values that have been extracted from `any` entities. This processor helps normalizing DialogFlow values when using `any` entities. | |
 |`IsEnglishYesNoQuestion`| Sets the parameter `nlp.stanford.isYesNo` to `true` if the user input is a yes/no question, and `false` otherwise | [See Stanford CoreNLP configuration](#stanford-corenlp-configuration)|
 |`EnglishSentiment` | Sets the parameter `nlp.stanford.sentiment` to a value in `["Very Negative", "Negative", "Neutral", "Positive", "Very Positive"]` corresponding to the sentiment extracted from the user input. | [See Stanford CoreNLP configuration](#stanford-corenlp-configuration) |
+|`ToxicityPostProcessor` | Sets `nlp.perspectiveapi`, `nlp.detoxify` or both (see [ToxicityPostProcessor usage](#toxicitypostprocessor-usage)) to an object that contains scores for different toxicity labels. | For PerspectiveAPI you need an API key. You can ask for it [here](https://docs.google.com/forms/d/e/1FAIpQLSdhBBnVVVbXSElby-jhNnEj-Zwpt5toQSCFsJerGfpXW66CuQ/viewform). For Detoxify you need to deploy a python server to make requests to the model.
 | `TrimParameterValuesPostProcessor` | Removes leading/trailing spaces in extracted parameter values (e.g. from "Barcelona " to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
 | `TrimPunctuationPostProcessor` | Removes punctuation in extracted parameter values (e.g. from "Barcelona!" to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
 
@@ -89,3 +90,30 @@ Stanford CoreNLP is not embedded by default in Xatkit. Add the following depende
 ```
 
 > 📚 You can use models for specific language by adapting the classifier. For example `<classifier>models-chinese</classifier>` imports the chinese models.
+
+## ToxicityPostProcessor usage
+
+See the [PerspectiveAPI](https://perspectiveapi.com/) and [Detoxify](https://github.com/unitaryai/detoxify) for more information about the language models.
+
+If you want to use Detoxify, add these properties to your bot with the proper parameters:
+```java
+botConfiguration.setProperty(USE_DETOXIFY, true);
+botConfiguration.setProperty(DetoxifyConfiguration.DETOXIFY_SERVER_URL, "YOUR SERVER URL");
+```
+If you want to use PerspectiveAPI, add these properties to your bot with the proper parameters:
+```java
+botConfiguration.setProperty(RECOGNITION_POSTPROCESSORS_KEY,"ToxicityPostProcessor");
+botConfiguration.setProperty(USE_PERSPECTIVE_API, true);
+botConfiguration.setProperty(PerspectiveApiConfiguration.API_KEY, "YOUR PERSPECTIVEAPI KEY");
+botConfiguration.setProperty(PerspectiveApiConfiguration.LANGUAGE, "YOUR LANGUAGE (en/es)");
+```
+PerspectiveAPI has other optional parameters that can be added to the bot: ``doNotStore``, ``clientToken`` and
+ ``sessionId``. See the official [description of the attributes and methods](https://support.perspectiveapi.com/s/about-the-api-methods) for more information.
+
+You can access to the toxicity scores this way:
+```java
+DetoxifyScore score = (DetoxifyScore) context.getIntent().getNlpData().get("nlp.detoxify");
+Double toxicity = score.getToxicity();
+```
+and the same way with PerspectiveAPI. See [PerspectiveAPI and Detoxify](https://github.com/xatkit-bot-platform/xatkit-runtime/tree/master/src/main/java/com/xatkit/core/recognition/processor/toxicity) code and the [toxicity example bot](https://github.com/xatkit-bot-platform/xatkit-examples/tree/master/LanguageProcessorsBots) for more information.
+
