@@ -20,7 +20,7 @@ xatkit.nlpjs.basicauth.username = <The username for the basic authentication of 
 xatkit.nlpjs.basicauth.password = <The password for the basic authentication of the NLP.js server>
 ```
 
-> 📚 You can find an empty version of the `test-variables.properties` file [here]().
+> 📚 You can find an empty version of the `test-variables.properties` file [here](https://raw.githubusercontent.com/xatkit-bot-platform/xatkit-runtime/master/src/test/resources/test-variables-empty.properties).
 
 - Add your DialogFlow credentials (JSON key) in `xatkit-runtime/src/test/resources` and name it accordingly to the `xatkit.dialogflow.credentials.path` value in your `test-variables.properties` file.
 
