@@ -100,6 +100,9 @@ If you want to use Detoxify, add these properties to your bot with the proper pa
 botConfiguration.setProperty(USE_DETOXIFY, true);
 botConfiguration.setProperty(DetoxifyConfiguration.DETOXIFY_SERVER_URL, "YOUR SERVER URL");
 ```
+
+> 📚 You'll need to wrap your Detoxify model in a REST API. See our [prototype implementation](https://github.com/xatkit-bot-platform/labs-detoxify-server) for more information.
+
 If you want to use PerspectiveAPI, add these properties to your bot with the proper parameters:
 ```java
 botConfiguration.setProperty(RECOGNITION_POSTPROCESSORS_KEY,"ToxicityPostProcessor");
