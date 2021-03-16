@@ -48,3 +48,4 @@
 - [HTTPS Support](https://github.com/xatkit-bot-platform/xatkit/wiki/HTTPS-support)
 - [Using influxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
 - [Testing your bots](https://github.com/xatkit-bot-platform/botium-connector-xatkit)
+- [Testing Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Testing-Xatkit)
