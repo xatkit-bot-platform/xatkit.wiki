@@ -113,6 +113,8 @@ botConfiguration.setProperty(PerspectiveApiConfiguration.LANGUAGE, "YOUR LANGUAG
 PerspectiveAPI has other optional parameters that can be added to the bot: ``doNotStore``, ``clientToken`` and
  ``sessionId``. See the official [description of the attributes and methods](https://support.perspectiveapi.com/s/about-the-api-methods) for more information.
 
+> 📚 See the [Perspective API documentation](https://support.perspectiveapi.com/s/docs-get-started) to request an API key.
+
 You can access to the toxicity scores this way:
 ```java
 DetoxifyScore score = (DetoxifyScore) context.getIntent().getNlpData().get("nlp.detoxify");
