@@ -7,8 +7,8 @@ At the technical level, the [connector](https://github.com/xatkit-bot-platform/n
 To use nlp.js in your bot, you first need to install this Node server. We recommend using Docker for this. Our NLP.js server is available at Docker hub. Follow the instructions below to download it and run it:
 
 ```bash
-docker pull xatkit/xatkit-nlp.js-server:latest
-docker run -p 8080:8080 -d xatkit/xatkit-nlp.js-server
+docker pull xatkitdocker/xatkit-nlp.js-server:latest
+docker run -p 8080:8080 -d xatkitdocker/xatkit-nlp.js-server
 ```
 
 This will run the server on the port 8080. Check the installation at http://localhost:8080. The server exposes a default agent called *default* that you can use in your bot (you can create additional ones).
