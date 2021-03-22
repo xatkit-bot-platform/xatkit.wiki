@@ -30,3 +30,13 @@ Also, you can always just look at the HTML page that displays the bot when [test
 ### Is your website a WordPress one?
 
 If so, installation is even easier. Just download our [free WordPress chatbot connector plugin](https://xatkit.com/wordpress-chatbot-plugin-xatkit-connector/) and enter your bot URL in the WP plugin configuration options
+
+### Is your website a Drupal one?
+
+If so, just install the Integration plugin for Drupal. https://www.drupal.org/project/xatkit
+
+We recommend the installation via composer:
+
+```composer require drupal/xatkit```
+
+Just enable the module and set the URL of your Xatkit server instance. Then, you are able to customize the text, logo, colors, and position of your Xatkit widget as shown on the Drupal project page. 
