@@ -140,6 +140,8 @@ This processor stores a list of possible language for the received user input. B
 botConfiguration.setProperty(LanguageDetectionPostProcessor.MAX_NUM_LANGUAGES_IN_SCORE, 4);
 ```
 
+> 💡 Detected languages are represented as [ISO 639-3](https://iso639-3.sil.org/code_tables/639/data) strings.
+
 This processor also stores a global, more accurate prediction in `context.getSession().get("OPENNLP_LAST_N_INPUTS_SCORE_PARAMETER_KEY")`. This prediction is computed on the last `n` user inputs. By default the processor considers the last 10 inputs, but this value can be customized with the following property:
 
 ```java
