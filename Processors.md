@@ -58,6 +58,7 @@ state("myState")
 |`ToxicityPostProcessor` | Sets `nlp.perspectiveapi`, `nlp.detoxify` or both (see [ToxicityPostProcessor usage](#toxicitypostprocessor-usage)) to an object that contains scores for different toxicity labels. | For PerspectiveAPI you need an API key. You can ask for it [here](https://docs.google.com/forms/d/e/1FAIpQLSdhBBnVVVbXSElby-jhNnEj-Zwpt5toQSCFsJerGfpXW66CuQ/viewform). For Detoxify you need to deploy a python server to make requests to the model (see [this](https://github.com/xatkit-bot-platform/labs-detoxify-server) example server).
 | `TrimParameterValuesPostProcessor` | Removes leading/trailing spaces in extracted parameter values (e.g. from "Barcelona " to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
 | `TrimPunctuationPostProcessor` | Removes punctuation in extracted parameter values (e.g. from "Barcelona!" to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
+| `LanguageDetectionPostProcessor` | - Detects the language of the last user input and sets it in `nlp.opennlp.langdetect.lastInput`.<br/>- Stores the detected language for the entire conversation in `context.getSession().get("OPENNLP_LAST_N_INPUTS_SCORE_PARAMETER_KEY")`. | A pre-trained language detection model. See [LanguageDetectionPostProcessor usage](#languagedetectionpostprocessor-usage)) |
 
 ## Stanford CoreNLP Configuration
 
@@ -122,3 +123,28 @@ Double toxicity = score.getToxicity();
 ```
 and the same way with PerspectiveAPI. See [PerspectiveAPI and Detoxify](https://github.com/xatkit-bot-platform/xatkit-runtime/tree/master/src/main/java/com/xatkit/core/recognition/processor/toxicity) code and the [toxicity example bot](https://github.com/xatkit-bot-platform/xatkit-examples/tree/master/LanguageProcessorsBots) for more information.
 
+## LanguageDetectionPostProcessor usage
+
+This processor requires a language detection model, you can configure it with the following propery:
+```java
+botConfiguration.setProperty(LanguageDetectionPostProcessor.OPENNLP_MODEL_PATH_PARAMETER_KEY,"/path/to/model");
+```
+
+> 📚 You can download the model provided by OpenNLP [here](http://opennlp.apache.org/models.html)
+
+This processor stores a list of possible language for the received user input. By default this list contains the 3 most probable languages. You can customize this number with the following property:
+```java
+/*
+ * Number of probable languages returned by the processor (default: 3)
+ */
+botConfiguration.setProperty(LanguageDetectionPostProcessor.MAX_NUM_LANGUAGES_IN_SCORE, 4);
+```
+
+This processor also stores a global, more accurate prediction in `context.getSession().get("OPENNLP_LAST_N_INPUTS_SCORE_PARAMETER_KEY")`. This prediction is computed on the last `n` user inputs. By default the processor considers the last 10 inputs, but this value can be customized with the following property:
+
+```java
+/*
+ * Number of user inputs to consider for the global prediction
+ */
+botConfiguration.setProperty(LanguageDetectionPostProcessor.MAX_NUM_USER_MESSAGES, 10);
+```
