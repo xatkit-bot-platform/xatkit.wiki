@@ -59,7 +59,8 @@ state("myState")
 | `TrimParameterValuesPostProcessor` | Removes leading/trailing spaces in extracted parameter values (e.g. from "Barcelona " to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
 | `TrimPunctuationPostProcessor` | Removes punctuation in extracted parameter values (e.g. from "Barcelona!" to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
 | `LanguageDetectionPostProcessor` | - Detects the language of the last user input and sets it in `nlp.opennlp.langdetect.lastInput`.<br/>- Stores the detected language for the entire conversation in `context.getSession().get("OPENNLP_LAST_N_INPUTS_SCORE_PARAMETER_KEY")`. | A pre-trained language detection model. See [LanguageDetectionPostProcessor usage](#languagedetectionpostprocessor-usage)) |
-
+|`EmojiToTextPreProcessor` | Replaces all emojis by its alias (i.e. the emoji name) or removes all emojis.
+|`EmojiPostProcessor` | Stores the emoji information in dedicated objects for all emojis found in the intent. Some emojis have sentiment related information. | A file with the sentiment information (available in the resources folder).
 ## Stanford CoreNLP Configuration
 
 Stanford CoreNLP is not embedded by default in Xatkit. Add the following dependencies in your bot's `pom.xml` if you want to use a Stanford CoreNLP processor:
@@ -150,3 +151,29 @@ This processor also stores a global, more accurate prediction in `context.getSes
  */
 botConfiguration.setProperty(LanguageDetectionPostProcessor.MAX_NUM_USER_MESSAGES, 10);
 ```
+
+## EmojiToTextPreProcessor usage
+
+If this processor is used, by default all emojis will be removed from the user input. To replace them by an alias, 
+you must set the configuration parameter:
+
+```java
+botConfiguration.setProperty(EmojiToTextPreProcessor.REMOVE_EMOJIS, false);
+```
+
+Note that to manually set the remove emojis option, you have to set a ```true``` value.
+
+## EmojiPostProcessor usage
+
+The information about an emoji (excluding sentiment-related information) is obtained from the [emoji-java](https://github.com/vdurmont/emoji-java) library. 
+
+The sentiment information is obtained from a file located in the resources folder, which contains positive, neutral 
+and negative scores for the positive, neutral and negative sentiment of the emoji, respectively. These scores are in 
+the [0,1] interval, being 0 the lowest possible value and 1 the highest one. The sum of the 3 values is always 1.
+This class contains positive, neutral and negative score (instead of a single generic) to allow the bot designers to 
+finely tune how sentiments from emojis are handled by their bot.
+
+There is also an attribute obtained from the sentiment file, ```frequencyInSentimentRanking```, that refers to the 
+number of occurences of the emoji in the training process of the sentiment scores. It can be used, for instance, to 
+ignore sentiment values of emojis with low ```frequencyInSentimentRanking``` (e.g. < 5) since the sentiment values 
+might not be enough truthful.
