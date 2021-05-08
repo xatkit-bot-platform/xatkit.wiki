@@ -46,22 +46,22 @@ state("myState")
 
 | Name | Description | Requirements |
 |-----|-----|-----|
-|`SpacePunctuationPreProcessor`| Adds spaces around punctuation when needed (e.g. from "?" to " ?"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
+|`EmojiToText` | Replaces all emojis by its alias (i.e. the emoji name) or removes all emojis.
+|`InternetSlang` | Translates slang terms by their standard-English form (e.g. from "idk who r u" to "I don't know who are you")| A `json` file containing a dictionary of slang terms (keys) and their respective translations (values). [See InternetSlangPreProcessor ussage](#internetslangpreprocessor-usage)
+|`SpacePunctuation`| Adds spaces around punctuation when needed (e.g. from "?" to " ?"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
 
 ## Post-Processors
 
 | Name | Description | Requirements |
 |-----|-----|-----|
-|`RemoveEnglishStopWords`| Removes English stop words from recognized intent's parameter values that have been extracted from `any` entities. This processor helps normalizing DialogFlow values when using `any` entities. | |
-|`IsEnglishYesNoQuestion`| Sets the parameter `nlp.stanford.isYesNo` to `true` if the user input is a yes/no question, and `false` otherwise | [See Stanford CoreNLP configuration](#stanford-corenlp-configuration)|
+|`Emoji` | Stores the emoji information in dedicated objects for all emojis found in the intent. Some emojis have sentiment related information. | [A file with the sentiment information](https://github.com/xatkit-bot-platform/xatkit-runtime/blob/master/src/main/resources/Emoji_Sentiment_Data_v1.0.csv) (available in the resources folder).
 |`EnglishSentiment` | Sets the parameter `nlp.stanford.sentiment` to a value in `["Very Negative", "Negative", "Neutral", "Positive", "Very Positive"]` corresponding to the sentiment extracted from the user input. | [See Stanford CoreNLP configuration](#stanford-corenlp-configuration) |
-|`ToxicityPostProcessor` | Sets `nlp.perspectiveapi`, `nlp.detoxify` or both (see [ToxicityPostProcessor usage](#toxicitypostprocessor-usage)) to an object that contains scores for different toxicity labels. | For PerspectiveAPI you need an API key. You can ask for it [here](https://docs.google.com/forms/d/e/1FAIpQLSdhBBnVVVbXSElby-jhNnEj-Zwpt5toQSCFsJerGfpXW66CuQ/viewform). For Detoxify you need to deploy a python server to make requests to the model (see [this](https://github.com/xatkit-bot-platform/labs-detoxify-server) example server).
-| `TrimParameterValuesPostProcessor` | Removes leading/trailing spaces in extracted parameter values (e.g. from "Barcelona " to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
-| `TrimPunctuationPostProcessor` | Removes punctuation in extracted parameter values (e.g. from "Barcelona!" to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
-| `LanguageDetectionPostProcessor` | - Detects the language of the last user input and sets it in `nlp.opennlp.langdetect.lastInput`.<br/>- Stores the detected language for the entire conversation in `context.getSession().get("OPENNLP_LAST_N_INPUTS_SCORE_PARAMETER_KEY")`. | A pre-trained language detection model. See [LanguageDetectionPostProcessor usage](#languagedetectionpostprocessor-usage)) |
-|`EmojiToTextPreProcessor` | Replaces all emojis by its alias (i.e. the emoji name) or removes all emojis.
-|`EmojiPostProcessor` | Stores the emoji information in dedicated objects for all emojis found in the intent. Some emojis have sentiment related information. | A file with the sentiment information (available in the resources folder).
-|`InternetSlangPreProcessor` | Translates slang terms by their standard-English form (e.g. from "idk who r u" to "I don't know who are you")| (Optional) a json file containing a dictionary of slang terms (keys) and their respective translations (values). By default it is used the [dictionary](https://github.com/xatkit-bot-platform/xatkit-runtime/blob/master/src/main/resources/noslang_english_dictionary.json) embedded in xatkit-runtime
+|`IsEnglishYesNoQuestion`| Sets the parameter `nlp.stanford.isYesNo` to `true` if the user input is a yes/no question, and `false` otherwise | [See Stanford CoreNLP configuration](#stanford-corenlp-configuration)|
+| `LanguageDetection` | - Detects the language of the last user input and sets it in `nlp.opennlp.langdetect.lastInput`.<br/>- Stores the detected language for the entire conversation in `context.getSession().get("OPENNLP_LAST_N_INPUTS_SCORE_PARAMETER_KEY")`. | A pre-trained language detection model. See [LanguageDetectionPostProcessor usage](#languagedetectionpostprocessor-usage)) |
+|`RemoveEnglishStopWords`| Removes English stop words from recognized intent's parameter values that have been extracted from `any` entities. This processor helps normalizing DialogFlow values when using `any` entities. | |
+| `TrimParameterValues` | Removes leading/trailing spaces in extracted parameter values (e.g. from "Barcelona " to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
+| `TrimPunctuation` | Removes punctuation in extracted parameter values (e.g. from "Barcelona!" to "Barcelona"). This processor is enabled by default when using the `NlpjsIntentRecognitionProvider`. | |
+|`Toxicity` | Sets `nlp.perspectiveapi`, `nlp.detoxify` or both (see [ToxicityPostProcessor usage](#toxicitypostprocessor-usage)) to an object that contains scores for different toxicity labels. | For PerspectiveAPI you need an API key. You can ask for it [here](https://docs.google.com/forms/d/e/1FAIpQLSdhBBnVVVbXSElby-jhNnEj-Zwpt5toQSCFsJerGfpXW66CuQ/viewform). For Detoxify you need to deploy a python server to make requests to the model (see [this](https://github.com/xatkit-bot-platform/labs-detoxify-server) example server).
 
 ## Stanford CoreNLP Configuration
 
@@ -169,7 +169,7 @@ Note that to manually set the remove emojis option, you have to set a ```true```
 
 The information about an emoji (excluding sentiment-related information) is obtained from the [emoji-java](https://github.com/vdurmont/emoji-java) library. 
 
-The sentiment information is obtained from a file located in the resources folder, which contains positive, neutral 
+The sentiment information is obtained from a [file](https://github.com/xatkit-bot-platform/xatkit-runtime/blob/master/src/main/resources/Emoji_Sentiment_Data_v1.0.csv) located in the resources folder, which contains positive, neutral 
 and negative scores for the positive, neutral and negative sentiment of the emoji, respectively. These scores are in 
 the [0,1] interval, being 0 the lowest possible value and 1 the highest one. The sum of the 3 values is always 1.
 This class contains positive, neutral and negative score (instead of a single generic) to allow the bot designers to 
@@ -184,7 +184,7 @@ might not be enough truthful.
 
 As this is a pre-processor, it translates the slang terms found in the provided slang dictionary before the intent recognition is performed. 
 
-To use a custom `json` file containing a dictionary, set this property of the bot configuration with the absolute path to the dictionary file.
+By default this pre-processor uses the [dictionary](https://github.com/xatkit-bot-platform/xatkit-runtime/blob/master/src/main/resources/noslang_english_dictionary.json) embedded in xatkit-runtime, which has been obtained from the [Noslang](https://www.noslang.com/dictionary/) online dictionary. To use a custom `json` file containing a dictionary, set this property of the bot configuration with the absolute path to the `json` file.
 ```java
 botConfiguration.setProperty(InternetSlangPreProcessor.SLANG_DICTIONARY_SOURCE, "<Absolute path to your file>");
 ```
