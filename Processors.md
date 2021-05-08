@@ -61,6 +61,8 @@ state("myState")
 | `LanguageDetectionPostProcessor` | - Detects the language of the last user input and sets it in `nlp.opennlp.langdetect.lastInput`.<br/>- Stores the detected language for the entire conversation in `context.getSession().get("OPENNLP_LAST_N_INPUTS_SCORE_PARAMETER_KEY")`. | A pre-trained language detection model. See [LanguageDetectionPostProcessor usage](#languagedetectionpostprocessor-usage)) |
 |`EmojiToTextPreProcessor` | Replaces all emojis by its alias (i.e. the emoji name) or removes all emojis.
 |`EmojiPostProcessor` | Stores the emoji information in dedicated objects for all emojis found in the intent. Some emojis have sentiment related information. | A file with the sentiment information (available in the resources folder).
+|`InternetSlangPreProcessor` | Translates slang terms by their standard-English form (e.g. from "idk who r u" to "I don't know who are you")| (Optional) a json file containing a dictionary of slang terms (keys) and their respective translations (values). By default it is used the [dictionary](https://github.com/xatkit-bot-platform/xatkit-runtime/blob/master/src/main/resources/noslang_english_dictionary.json) embedded in xatkit-runtime
+
 ## Stanford CoreNLP Configuration
 
 Stanford CoreNLP is not embedded by default in Xatkit. Add the following dependencies in your bot's `pom.xml` if you want to use a Stanford CoreNLP processor:
@@ -177,3 +179,13 @@ There is also an attribute obtained from the sentiment file, ```frequencyInSenti
 number of occurences of the emoji in the training process of the sentiment scores. It can be used, for instance, to 
 ignore sentiment values of emojis with low ```frequencyInSentimentRanking``` (e.g. < 5) since the sentiment values 
 might not be enough truthful.
+
+## InternetSlangPreProcessor usage
+
+As this is a pre-processor, it translates the slang terms found in the provided slang dictionary before the intent recognition is performed. 
+
+To use a custom `json` file containing a dictionary, set this property of the bot configuration with the absolute path to the dictionary file.
+```java
+botConfiguration.setProperty(InternetSlangPreProcessor.SLANG_DICTIONARY_SOURCE, "<Absolute path to your file>");
+```
+
