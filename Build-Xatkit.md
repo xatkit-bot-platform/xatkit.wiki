@@ -82,7 +82,7 @@ mvn clean install -DskipTests
 
 If you just want to update a specific component, move to the component's folder and write  
 ```bash
-git checkour master
+git checkout master
 git pull
 mvn clean install -DskipTests
 ```
