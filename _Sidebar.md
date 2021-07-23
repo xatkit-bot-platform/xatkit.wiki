@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Home)
 - [Install Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
+- [Join our community](https://github.com/xatkit-bot-platform/xatkit/wiki/Community)
 
 # Your first bot
 
@@ -49,3 +50,4 @@
 - [Using influxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
 - [Testing your bots](https://github.com/xatkit-bot-platform/botium-connector-xatkit)
 - [Testing Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Testing-Xatkit)
+
