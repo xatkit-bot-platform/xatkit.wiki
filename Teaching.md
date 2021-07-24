@@ -30,7 +30,8 @@ We strongly believe that <strong>Xatkit is the best bot platform for academics <
 introduce (chat)bots and/or chatbot development in any course. And beyond offering our platform for free, we'll be happy to help you on that.
 
 ### So, what are we offering?
- - Provide teaching materials on Xatkit and bots and chatbots in general
+ - Provide teaching materials on Xatkit and bots and chatbots in general including their application to specific 
+   areas like eCommerce.
 - Tutorials and guidance on how to use Xatkit.
 - (up to you) Our participation in a course session/s to cover some aspects above. This could be a physical or remote participation depending on where you are.
   
