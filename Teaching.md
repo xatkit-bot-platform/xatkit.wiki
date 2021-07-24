@@ -23,3 +23,23 @@ See some already completed collaborations between Xatkit and universities around
 
 - New [language pre and postprocessors](https://github.com/xatkit-bot-platform/xatkit/wiki/Processors) for chatbots as part of the final engineering degree project by [Marcos Gómez 
   Vázquez](https://www.linkedin.com/in/mgv99/)
+
+## Let's collaborate
+
+We strongly believe that <strong>Xatkit is the best bot platform for academics </strong>looking for an easy way to 
+introduce (chat)bots and/or chatbot development in any course. And beyond offering our platform for free, we'll be happy to help you on that.
+
+### So, what are we offering?
+ - Provide teaching materials on Xatkit and bots and chatbots in general
+- Tutorials and guidance on how to use Xatkit.
+- (up to you) Our participation in a course session/s to cover some aspects above. This could be a physical or remote participation depending on where you are.
+  
+### What do we expect from you?
+- Feedback on the experience from your teacher’s point of view
+- And that at least one of the important assignments of the course involves using or contributing to Xatkit (a new 
+platform, a NLP-related experiment or just creating a cool bot we can feature). As you can see from the examples 
+  above, this could end in a nice win-win situation where the work of your students gets featured as part of the Xatkit organization in GitHub. Choosing the assignment is up to you but we can help you assess how well it fits the time constraints and student profile of your course.
+- (Alternatively) You could also organize a kind of hackathon as a practical exercise for the course. This may be 
+even more exciting for the students and facilitate our “presence” and promotion of the event.
+
+[Get in touch](https://xatkit.com/contact-us/) to start discussing the best way to bring chatbots in your classroom!.
