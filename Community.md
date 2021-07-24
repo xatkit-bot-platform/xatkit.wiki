@@ -12,3 +12,8 @@ You can find us on the open [Slack workspace for Xatkit](https://join.slack.com/
  
  - Twitter [@Xatkit](https://twitter.com/xatkit)
 - LinkedIn [Xatkit](https://www.linkedin.com/company/xatkit/)
+
+
+## Newsletter
+
+Do not miss our Xatkit and chabot news!. [Subscribe to our newsletter](https://xatkit.com/newsletter/).

@@ -51,3 +51,7 @@
 - [Testing your bots](https://github.com/xatkit-bot-platform/botium-connector-xatkit)
 - [Testing Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Testing-Xatkit)
 
+# Collaborations
+
+- [Teaching chatbots with Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Teaching)
+- [Research on chatbots with Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Research)
