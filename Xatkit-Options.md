@@ -1,5 +1,3 @@
-> ⚠ This page is out of date and will be reworked soon.
-
 Xatkit supports several options that can be set through its *Configuration* object. This `botConfiguration` object is passed together with the bot model when running the desired bot.
 
 ```java
