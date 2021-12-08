@@ -41,13 +41,15 @@
     - [Neo4j](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Neo4j-Platform)
     - [Zapier](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
     - [Spotify](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Spotify-Platform)
-    
-# Advanced Concepts
 
+# Bot monitoring
 - [Monitoring API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
+- [Using PostgreSQL](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-PostgreSQL)
+- [Using influxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
+
+# Advanced Concepts
 - [Deploy a bot behind a reverse proxy](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploy-a-Xatkit-bot-behind-a-reverse-proxy)
 - [HTTPS Support](https://github.com/xatkit-bot-platform/xatkit/wiki/HTTPS-support)
-- [Using influxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB)
 - [Testing your bots](https://github.com/xatkit-bot-platform/botium-connector-xatkit)
 - [Testing Xatkit](https://github.com/xatkit-bot-platform/xatkit/wiki/Testing-Xatkit)
 
