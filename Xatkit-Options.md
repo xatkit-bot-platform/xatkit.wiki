@@ -41,7 +41,7 @@ These options affect Xatkit behavior independently of the selected *intent recog
 |`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `true`) |
 |`xatkit.recognition.preprocessors` | List of comma-separated Strings | The name of the pre-processors to activate for the bot (unqualified class names) | Optional (default: empty list) |
 |`xatkit.recognition.postprocessors` | List of comma-separated Strings | The name of the post-processors to activate for the bot (unqualified class names) | Optional (default: empty list) |
-|`xatkit.data.directory` | String | The path of the directory used to store execution data | Optional (default `./data`) |
+Add|`xatkit.data.directory` | String | The path of the directory used to store execution data when using the internal MapDB for monitoring | Optional (default `./data`) |
 |`xatkit.server.port` | Integer | The port used by the Xatkit server to receive events and expose services | Optional (default 5000) |
 |`xatkit.server.public_url` | String | The public URL of the deployed Xatkit server. This value is used to deploy the admin test bot and connect it to the running Xatkit instance. | Optional (the bot will be accessible at  `http://localhost:5000` if not specified) |
 | `xatkit.server.ssl.keystore` | String | The location of the keystore to use to sign *https* responses. | Optional (the bot won't support *https* if not specified). **Note**: if this property is specified the configuration **must** contain a value for `xatkit.server.public_url`.

@@ -31,7 +31,7 @@
 - [Xatkit React Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-React-Platform)
 - [Xatkit Giphy Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Giphy-Platform)
 - [Xatkit Github Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Github-Platform)
-- [Xatkit REST Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Rest-Platform)
+- [Xatkit Telegram Platform](https://github.com/xatkit-bot-platform/xatkit-telegram-platform)
 - [Lab Platforms](https://github.com/xatkit-bot-platform/xatkit/wiki/community-driven-platforms)
     - [Twitter](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
     - [FB Messenger](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Facebook-Messenger-Platform)
@@ -41,6 +41,7 @@
     - [Neo4j](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Neo4j-Platform)
     - [Zapier](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
     - [Spotify](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Spotify-Platform)
+    - [Xatkit REST Platform](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Rest-Platform)
 
 # Bot monitoring
 - [Monitoring API](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/REST-API)
