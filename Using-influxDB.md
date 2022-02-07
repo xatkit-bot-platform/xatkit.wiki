@@ -42,10 +42,19 @@ InfluxDB should be available at http://localhost:8086
 
 # Xatkit database options
 
+Add the following dependency to your `pom.xml`
+```
+<dependency>
+    <groupId>com.xatkit</groupId>
+    <artifactId>xatkit-logs-influx</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+</dependency>
+```
+
 In order to make the bot work with influxDB you will need to set up **ALL** of the following [options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options).
 | OPTION | DEFINITION |
 |---------|------------|
-| xatkit.database.model| influxDB (Default: MapDB) | 
+| xatkit.logs.database| com.xatkit.core.reocognition.RecognitionMonitorInflux | 
 | xatkit.influx.token | token that connects to the bucket |
 | xatkit.influx.bucket | influxDB bucket that we want to populate with our bot's data |
 | xatkit.influx.organization | influxDB defined organization where the bucket belongs |
