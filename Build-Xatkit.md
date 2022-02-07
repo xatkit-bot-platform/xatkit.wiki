@@ -25,6 +25,9 @@ This command will clone several Git repositories under the `xatkit/` directory:
 - `xatkit/xatkit-runtime`: the Xatkit execution engine
 - `xatkit/xatkit-metamodels/*`: the Xatkit base metamodels
 - `xatkit/platforms/*`: the Xatkit platforms bundled with the base distribution
+- `xatkit/intent-providers`: the intent providers supported by Xatkit
+- `xatkit/processors`: the processors bundled with Xatkit
+- `xatkit/monitoring`: the monitoring solutions bundled with Xatkit
 
 Each Git repository contains a maven project that can be imported in your preferred IDE.
 
