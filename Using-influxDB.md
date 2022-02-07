@@ -54,7 +54,7 @@ Add the following dependency to your `pom.xml`
 In order to make the bot work with influxDB you will need to set up **ALL** of the following [options](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options).
 | OPTION | DEFINITION |
 |---------|------------|
-| xatkit.logs.database| com.xatkit.core.reocognition.RecognitionMonitorInflux | 
+| xatkit.logs.database| com.xatkit.core.recognition.RecognitionMonitorInflux | 
 | xatkit.influx.token | token that connects to the bucket |
 | xatkit.influx.bucket | influxDB bucket that we want to populate with our bot's data |
 | xatkit.influx.organization | influxDB defined organization where the bucket belongs |
