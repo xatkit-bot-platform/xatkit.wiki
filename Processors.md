@@ -1,7 +1,16 @@
 Xatkit embeds *processors*: additional pieces of logic that can be plugged to tune the intent recognition process. *Pre-processors* operate on the user input to optimize it before intent extraction (e.g. by adding a question mark at the end of a sentence that is obviously a question). *Post-processors* are designed to operate *after* the intent recognition process, usually to set additional context parameters (e.g. perform some sentiment analysis, set whether the input is a yes/no question, etc). 
 
-## Enable Xatkit Processors
+## Add the Xatkit Processors dependency
+Xatkit processors are bundled in a specific project you need to add to your `pom.xml`:
+```xml
+<dependency>
+    <groupId>com.xatkit</groupId>
+    <artifactId>xatkit-processors</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+</dependency>
+```
 
+## Enable Xatkit Processors
 Unless explicitly stated in the documentation, Xatkit processors can be used with *any* intent recognition engine. The bot properties file accepts the following keys to enable pre/post processors:
 
 ```properties
