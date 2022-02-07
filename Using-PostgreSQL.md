@@ -67,7 +67,6 @@ In order to make the bot work with PostgreSQL you will need to set up **ALL** of
 | OPTION | DEFINITION |
 |---------|------------|
 | xatkit.logs.database | com.xatkit.core.recognition.RecognitionMonitorPostgreSQL |
-| xatkit.database.model| postgresql | 
 | xatkit.postgres.url | Where to find the database. Example: `jdbc:postgresql://localhost:5432/test_monitoring` for a`test_monitoring` db in a postgresql instance listening on port 5432 in our localhost) |
 | xatkit.postgresql.user | ID of the user to connect to the database. Example: the `monitoring` user defined above |
 | xatkit.postgresql.password | Password for the user. Example: `testmonitoring` for the `monitoring` user |
