@@ -17,7 +17,7 @@ Then, add the following dependency in your `pom.xml` file:
 ```xml
 <dependency>
     <groupId>com.xatkit</groupId>
-    <artifactId>xatkit-dialogflow</artifactId>
+    <artifactId>xatkit-nlpjs</artifactId>
     <version>0.0.1-SNAPSHOT</version>
 </dependency>
 ```
