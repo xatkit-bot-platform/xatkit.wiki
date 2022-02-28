@@ -71,6 +71,7 @@ In order to make the bot work with PostgreSQL you will need to set up **ALL** of
 | xatkit.postgresql.user | ID of the user to connect to the database. Example: the `monitoring` user defined above |
 | xatkit.postgresql.password | Password for the user. Example: `testmonitoring` for the `monitoring` user |
 | xatkit.postgresql.bot_id | Identifier for the bot for which we are storing the monitoring data. |
+| xatkit.recognition.enable_monitoring | Allows to enable/disable intent recognition monitoring	(default false so set it to true to activate the monitoring)
 
 # Analyzing the monitoring data
 
