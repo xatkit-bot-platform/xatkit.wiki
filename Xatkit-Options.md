@@ -36,7 +36,7 @@ These options affect Xatkit behavior independently of the selected *intent recog
 | Key                      | Values | Description                                                  | Constraint    |
 | ------------------------ | ------ | ------------------------------------------------------------ | ------------- |
 | `xatkit.message.delay` | Integer | The delay (in milliseconds) to wait before sending message | Optional (default `0`) |
-|`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `true`) |
+|`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `false`) |
 |`xatkit.recognition.preprocessors` | List of comma-separated Strings | The name of the pre-processors to activate for the bot (unqualified class names) | Optional (default: empty list) |
 |`xatkit.data.directory` | String | The path of the directory used to store execution data when using the internal MapDB for monitoring | Optional (default `./data`) |
 |`xatkit.recognition.postprocessors` | List of comma-separated Strings | The name of the post-processors to activate for the bot (unqualified class names) | Optional (default: empty list) |
