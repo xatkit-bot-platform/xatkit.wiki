@@ -214,4 +214,4 @@ GET /analytics/monitoring/sessions/stats
 
 Xatkit uses an internal [MapDB](https://mapdb.org/) database to be able to register the bot activity. But for more 
 efficient and long-term storage you can also configure Xatkit to store the running bot's data into an [InfluxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB) 
-database or a [PostgreSQL](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-PostgreSQL.md) relational one.
+database or a [PostgreSQL](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-PostgreSQL) relational one.
