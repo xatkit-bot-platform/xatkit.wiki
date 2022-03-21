@@ -6,7 +6,7 @@ This article details how to deploy a Xatkit bot on a Slack workspace using the [
 
 **Requirements**
 - A Slack account with administrative rights on the workspace where the bot is deployed
-- A local [Xatkit installation](https://github.com/xatkit-bot-platform/xatkit/wiki/Installation)
+- A local [Xatkit installation](https://github.com/xatkit-bot-platform/xatkit/wiki/Build-Xatkit)
 
 ## Introduction
 
