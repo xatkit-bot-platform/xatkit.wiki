@@ -1,5 +1,3 @@
-> ⚠ This page is out of date and will be reworked soon.
-
 Xatkit supports several options that can be set through its *Configuration* object. This `botConfiguration` object is passed together with the bot model when running the desired bot.
 
 ```java
@@ -38,18 +36,12 @@ These options affect Xatkit behavior independently of the selected *intent recog
 | Key                      | Values | Description                                                  | Constraint    |
 | ------------------------ | ------ | ------------------------------------------------------------ | ------------- |
 | `xatkit.message.delay` | Integer | The delay (in milliseconds) to wait before sending message | Optional (default `0`) |
-|`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `true`) |
+|`xatkit.recognition.enable_monitoring` | Boolean | Allows to enable/disable intent recognition monitoring | Optional (default `false`) |
 |`xatkit.recognition.preprocessors` | List of comma-separated Strings | The name of the pre-processors to activate for the bot (unqualified class names) | Optional (default: empty list) |
+|`xatkit.data.directory` | String | The path of the directory used to store execution data when using the internal MapDB for monitoring | Optional (default `./data`) |
 |`xatkit.recognition.postprocessors` | List of comma-separated Strings | The name of the post-processors to activate for the bot (unqualified class names) | Optional (default: empty list) |
-|`xatkit.data.directory` | String | The path of the directory used to store execution data | Optional (default `./data`) |
 |`xatkit.server.port` | Integer | The port used by the Xatkit server to receive events and expose services | Optional (default 5000) |
 |`xatkit.server.public_url` | String | The public URL of the deployed Xatkit server. This value is used to deploy the admin test bot and connect it to the running Xatkit instance. | Optional (the bot will be accessible at  `http://localhost:5000` if not specified) |
-| `xatkit.server.ssl.keystore` | String | The location of the keystore to use to sign *https* responses. | Optional (the bot won't support *https* if not specified). **Note**: if this property is specified the configuration **must** contain a value for `xatkit.server.public_url`.
-| `xatkit.server.ssl.keystore.store.password` | String | The store password of the SSL keystore | Mandatory if the configuration contains a keystore location |
-| `xatkit.server.ssl.keystore.key.password` | String | The key password of the SSL keystore |Mandatory if the configuration contains a keystore location |
-| `xatkit.platforms.custom.XXX` | String | `XXX` must be the name of a platform **alias** used in the execution model, and the property value is the path of the platform's `.platform` file. This option allows to decouple the execution model from custom platform location, easing their deployment in production environments (where paths are typically different). Note that custom platforms imported using absolute paths do not need to specify this property. | Mandatory if the execution model contains platform aliases |
-| `xatkit.libraries.custom.XXX` | String | `XXX` must be the name of an intent library **alias** used in the execution model, and the property value is the path of the library's `.intent` file. This option allows to decouple the execution model from custom libraries location, easing their deployment in production environments (where paths are typically different). Note that custom libraries imported using absolute paths do not need to specify this property. | Mandatory if the execution model contains library aliases |
-| `xatkit.platforms.abstract.XXX` | String | `XXX` must be an **abstract** platform name, and the property value the *path* attribute of the concrete platform to use. For example, the property `xatkit.platforms.abstract.ChatPlatform = com.xatkit.plugins.slack.platform.SlackPlatform` will start a bot using the implementing the chat platform actions with Slack. | Mandatory if the execution model uses actions from abstract platforms |
 | `xatkit.event.matcher.print_builder` | Boolean | Debug option that can be enabled to log the content of the `EventInstanceBuilder` before building the matched `EventInstance`. This method allows to check the received JSON payload representing the event. | Optional (default `false`) |
 
 ## Command Line Arguments

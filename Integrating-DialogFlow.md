@@ -50,13 +50,30 @@ Your DialogFlow agent is now ready to be used with Xatkit!
 
 ## Configure Xatkit
 
-The last step to do in order to use our DialogFlow agent from Xatkit is to update the *configuration file/object* that will be coupled with the XatkitCore object to tell the *Xatkit Runtime* component where to deploy the bot and give it the required credentials. Open `GreetingsBot.properties` (or directly modify the `Configuration` object), and add the following properties:
-
+Last but not least, we need to configure our Xatkit bot to use the DialogFlow agent we just created. To do so we first need to add a dependency to our `pom.xml` file:
+```xml
+<dependency>
+    <groupId>com.xatkit</groupId>
+    <artifactId>xatkit-dialogflow</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+</dependency>
+```
+Then we need to update the bot's *configuration file/object* to tell the runtime engine to use the DialogFlow connector. Open `GreetingsBot.properties` (or directly modify the `Configuration` object), and add the following properties:
 ```properties
+xatkit.intent.provider = com.xatkit.core.recognition.dialogflow.DialogFlowIntentRecognitionProvider
 xatkit.dialogflow.projectId	= <Your agent Project ID>
 xatkit.dialogflow.credentials.path = <Path to the downloaded JSON credential file>
 xatkit.dialogflow.language = en-US
 xatkit.dialogflow.clean_on_startup = true
+```
+
+Note that you can use static constants to set these values if you are working with a configuration object (and not a file):
+```java
+botConfiguration.addProperty(IntentRecognitionProviderFactory.INTENT_PROVIDER_KEY, DialogFlowConfiguration.DIALOGLFOW_INTENT_PROVIDER);
+botConfiguration.addProperty(DialogFlowConfiguration.PROJECT_ID_KEY, "<Your agent Project ID>");
+botConfiguration.addProperty(DialogFlowConfiguration.GOOGLE_CREDENTIALS_PATH_KEY, "<Path to the downloaded JSON credential file>");
+botConfiguration.addProperty(DialogFlowConfiguration.LANGUAGE_CODE_KEY, "en-US");
+botConfiguration.addProperty(DialogFlowConfiguration.CLEAN_AGENT_ON_STARTUP_KEY, true);        
 ```
 
 These properties tell Xatkit to use your DialogFlow agent, and provides the path to the JSON credential file downloaded from your service account. Note that the path of the credential file can be absolute or relative. 

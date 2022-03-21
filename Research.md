@@ -6,10 +6,9 @@ initiatives to <strong>create together better bots for everyone</strong>.
 
 ## Research results
 
-- The more complete presentation of the Xatkit architecture and philosophy. Read it <a href="https://ieeexplore.ieee.org/document/8960373/" target="_blank" rel="noopener noreferrer">here</a>.
+- Start by taking the look at the more complete presentation of the Xatkit architecture and philosophy. Read it <a href="https://ieeexplore.ieee.org/document/8960373/" target="_blank" rel="noopener noreferrer">here</a>.
 
-- All the [software challenges of building smart chatbots](https://xatkit.
-  com/the-software-challenges-of-building-smart-chatbots/)
+- All the [software challenges of building smart chatbots](https://xatkit.com/the-software-challenges-of-building-smart-chatbots/)
   
 - The Open Data movement promotes the free distribution of data. More and more companies and governmental 
   organizations are making their data available online following the Open Data philosophy. Nevertheless, regular citizens cannot really benefit from these initiatives as they lack the technical skills to read and process these open data resources. We present an approach to automatically derive full-fledged chatbots from API-based Open Data sources. Read more <a href="https://arxiv.org/abs/2007.10503" target="_blank" rel="noopener noreferrer">here</a>.

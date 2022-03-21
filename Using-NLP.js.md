@@ -13,10 +13,29 @@ docker run -p 8080:8080 -d xatkitdocker/xatkit-nlp.js-server
 
 This will run the server on the port 8080. Check the installation at http://localhost:8080. The server exposes a default agent called *default* that you can use in your bot (you can create additional ones).
 
-Then, just add the following [properties](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options) to your bot configuration file (‘ca’ is the standard language code for Catalan, so in this example the bot will be able to speak Catalan):
+Then, add the following dependency in your `pom.xml` file:
+```xml
+<dependency>
+    <groupId>com.xatkit</groupId>
+    <artifactId>xatkit-nlpjs</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+</dependency>
+```
+
+Finally, add the following [properties](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options) to your bot configuration file (‘ca’ is the standard language code for Catalan, so in this example the bot will be able to speak Catalan):
 
 ```properties
+xatkit.intent.provider = com.xatkit.core.recognition.nlpjs.NlpjsIntentRecognitionProvider
 xatkit.nlpjs.agentId = default
 xatkit.nlpjs.language = ca
 xatkit.nlpjs.server = http://localhost:8080
+```
+
+Note that you can use static constants to set these values if you are working with a configuration object (and not a file):
+
+```java
+botConfiguration.addProperty(IntentRecognitionProviderFactory.INTENT_PROVIDER_KEY, NlpjsConfiguration.NLPJS_INTENT_PROVIDER);
+botConfiguration.addProperty(NlpjsConfiguration.AGENT_ID_KEY, "default");
+botConfiguration.addProperty(NlpjsConfiguration.LANGUAGE_CODE_KEY, "ca");
+botConfiguration.addProperty(NlpjsConfiguration.NLPJS_SERVER_KEY, "http://localhost:8080"); 
 ```

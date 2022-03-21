@@ -1,4 +1,5 @@
-Xatkit exposes information about a running bot through a REST API. This page details the different endpoints, expected parameters, and response examples.
+Xatkit exposes information about a running bot through a monitoring REST API. This page details the different 
+endpoints, expected parameters, and response examples.
 
 ## Monitoring API
 
@@ -208,3 +209,9 @@ GET /analytics/monitoring/sessions/stats
 ```
 
 **Note**: the `averageSessionTime` field represents the average session time in *seconds*.
+
+## Storing monitoring data
+
+Xatkit uses an internal [MapDB](https://mapdb.org/) database to be able to register the bot activity. But for more 
+efficient and long-term storage you can also configure Xatkit to store the running bot's data into an [InfluxDB](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-influxDB) 
+database or a [PostgreSQL](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-PostgreSQL) relational one.
