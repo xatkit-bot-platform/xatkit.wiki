@@ -8,7 +8,7 @@
 
 - [Getting Started](https://github.com/xatkit-bot-platform/xatkit/wiki/Getting-Started)
 - [Configuring your bot](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-Options)
-- [Integrating DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
+- [Integrating an Intent Recognition Provider](https://github.com/xatkit-bot-platform/xatkit/wiki/Intent-Recognition-Providers)
 - [Adding a bot to your website](https://github.com/xatkit-bot-platform/xatkit/wiki/Add-your-bot-to-any-page)
 - [Deploying on Slack](https://github.com/xatkit-bot-platform/xatkit/wiki/Deploying-on-Slack)
 
@@ -22,6 +22,7 @@
 # NLP in Xatkit
 - [DialogFlow](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Integrating-DialogFlow)
 - [NLP.js](https://github.com/xatkit-bot-platform/xatkit/wiki/Using-NLP.js)
+- [Xatkit NLU Engine](https://github.com/xatkit-bot-platform/xatkit/wiki/Xatkit-NLU)
 - [Language Processors](https://github.com/xatkit-bot-platform/xatkit/wiki/Processors)
 
 # Platforms
