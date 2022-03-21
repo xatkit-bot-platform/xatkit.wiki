@@ -12,7 +12,7 @@ Refer to:
 - [Xatkit NLU Server Engine](https://github.com/xatkit-bot-platform/xatkit-nlu-server) for all details installing, 
   configuring and running Xatkit NLU and the current functionalities the engine offers
 - [Xatkit NLU Client](https://github.com/xatkit-bot-platform/xatkit-nlu-client) for all details on configuring 
-  Xatkit NLU as your intent recognitnion provider for Xatkit.
+  Xatkit NLU as your intent recognition provider for Xatkit.
 
 
 *Xatkit Tip: Use it for exploration and protoyping scenarios*
