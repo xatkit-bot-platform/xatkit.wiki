@@ -24,7 +24,9 @@ The console will log some initialization information, and after a few seconds yo
 You can test your chatbot here http://localhost:5000/admin (note that the bots behavior can be slightly different on the test page than when it is deployed on a server)
 ```
 
-Open your browser and navigate to http://localhost:5000/admin to test your deployed web-based bot! Remember this bot is just a greetings bot to test your installation so beyond saying 'Hi', the bot will respond to everything else with the default answer!. Also, to simplify its configuration, this sample bot just uses regular expression to match your intent but you could easily configure it to [use a real NLP such as DialogFlow](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow). You can see a more complete online demo by talking to **Xat**, the bot waiting to assist you in [our home page](https://xatkit.com/). 
+Open your browser and navigate to http://localhost:5000/admin to test your deployed web-based bot! Remember this bot is just a greetings bot to test your installation so beyond saying 'Hi', the bot will respond to everything else with the default answer! Also, to simplify its configuration, this sample bot just uses regular expression to match your intent but you could easily configure it to [use a real NLP such as DialogFlow](https://github.com/xatkit-bot-platform/xatkit/wiki/Integrating-DialogFlow). 
+
+You can see a more complete online demo by talking to **our ecommerce chatbot**, available as a demo in [our home page](https://xatkit.com/). 
 
 ![Greetings Bot Example](https://raw.githubusercontent.com/wiki/xatkit-bot-platform/xatkit/img/greetings-bot-example-updated.gif)
 
@@ -39,7 +41,7 @@ You can also kickstart the process thanks to our pre-configured [Xakit Bot Templ
 
 ## What platforms are available in Xatkit?
 
-Your bot will be able to use any of the over a dozen platforms (and counting) available in Xatkit such as Slack, Github, React ... You can find the full list of supported platform in our [wiki](https://github.com/xatkit-bot-platform/xatkit/wiki).
+Your bot will be able to use any of the over a dozen platforms (and counting) available in Xatkit such as Slack, Telegram, Github, React ... You can find the full list of supported platform in our [wiki](https://github.com/xatkit-bot-platform/xatkit/wiki).
 
 ## Troubleshooting
 
@@ -49,7 +51,7 @@ If you experience any issue with Xatkit you can open an issue on [our tracker](h
 
 You want to contribute to Xatkit? We would love to hear from you. Remember that there are [many ways to support open source projects](https://livablesoftware.com/5-ways-to-thank-open-source-maintainers/) beyond committing code!. Talking about Xatkit, writing documentation, contributing examples,... all are great ways to help us.
 
-And, of course, if you want/can fix bugs and/or implement new features for Xatkit, do not not hesitate to create a pull-request on the repository you updated and we will be happy to review your code and help you!
+And, of course, if you want/can fix bugs and/or implement new features for Xatkit, do not hesitate to create a pull-request on the repository you updated and we will be happy to review your code and help you!
 
 ## Contact
 
