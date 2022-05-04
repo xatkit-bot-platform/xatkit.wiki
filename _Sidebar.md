@@ -34,7 +34,7 @@
 - [Xatkit Github Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Github-Platform)
 - [Xatkit Telegram Platform](https://github.com/xatkit-bot-platform/xatkit-telegram-platform)
 - [Lab Platforms](https://github.com/xatkit-bot-platform/xatkit/wiki/community-driven-platforms)
-    - [WhatApp via Twilio](https://github.com/xatkit-bot-platform/xatkit-whatsapp-via-twilio-platform)
+    - [WhatsApp via Twilio](https://github.com/xatkit-bot-platform/xatkit-whatsapp-via-twilio-platform)
     - [Twitter](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
     - [FB Messenger](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Facebook-Messenger-Platform)
     - [Discord](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Discord-Platform)
