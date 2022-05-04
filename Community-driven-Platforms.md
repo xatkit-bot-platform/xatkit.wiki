@@ -6,6 +6,7 @@ Still, if you're interested in connecting Xatkit with any of them, they could be
 
 Check the list of community platforms:
 
+- [Xatkit WhatsApp (via Twilio) Platform](https://github.com/xatkit-bot-platform/xatkit-whatsapp-via-twilio-platform)
 - [Xatkit Twitter Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Twitter-Platform)
 - [FB Messenger](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Facebook-Messenger-Platform)
 - [Xatkit Discord Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Discord-Platform)
@@ -13,3 +14,4 @@ Check the list of community platforms:
 - [Xatkit UML Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-UML-Platform)
 - [Xatkit Neo4j Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Neo4j-Platform)
 - [Xatkit Zapier Platform](https://github.com/xatkit-bot-platform/xatkit-releases/wiki/Xatkit-Zapier-Platform)
+
