@@ -6,9 +6,7 @@ While this provider does not require any configuration, it has been originally d
 For non-trivial chatbots, Xatkit integrates with a number of NLU engines, each one offering a different trade-off in 
 terms of licenses, deployment requirements, ... Take a look at the options and see which ones works best for you. 
 
-Keep in mind that following our [chatbot orchestration platform](https://xatkit.
-com/chatbot-orchestration-platform-open-source/) philsophy, it's not difficult to integrate other options, if you 
-need so.
+Keep in mind that following our [chatbot orchestration platform](https://xatkit.com/chatbot-orchestration-platform-open-source/) philsophy, it's not difficult to integrate other options, if you need so.
 
 ## Available Intent Recognition Providers
 
